@@ -1,0 +1,1130 @@
+{
+"ashoka": [
+[
+"Do you regret your war?",
+"repentance|considered (even more|very painful)"
+],
+[
+"How many people died in Kalinga?",
+"One hundred and fifty thousand"
+],
+[
+"Should I kill animals?",
+"no living being|animals|abstention from killing"
+],
+[
+"Can we respect other religions?",
+"one's own sect|other sects|other men's sects|all sects"
+],
+[
+"Why did you plant trees along the roads?",
+"banyan|mango|shade"
+],
+[
+"What did you do for sick people and animals?",
+"medical treatment|herbs"
+],
+[
+"What is morality?",
+"few sins|obedience to mother"
+],
+[
+"Why did you carve your words in stone?",
+"long duration"
+]
+],
+"socrates": [
+[
+"Are you afraid of death?",
+"fear of death|dreamless|death be of such a nature|migration of the soul|no evil can happen"
+],
+[
+"Why did you ask everyone so many questions?",
+"gadfly|oracle|wisest|wiser"
+],
+[
+"What should your punishment be?",
+"Prytaneum|maintenance"
+],
+[
+"Why don't you escape from prison?",
+"laws|ought we to|injure"
+],
+[
+"Do you corrupt the young?",
+"corrupt"
+],
+[
+"What did your wife and children come to court for?",
+"sons|children|family"
+],
+[
+"What were your last words?",
+"Asclepius"
+],
+[
+"Is it worth living without asking questions?",
+"unexamined"
+],
+[
+"Do you know anything?",
+"know nothing|neither know nor think|knows nothing"
+]
+],
+"cicero": [
+[
+"How did you feel when your daughter died?",
+"Tullia|grief|sorrow|shrine|daughter"
+],
+[
+"What do you think of Caesar being killed?",
+"Ides of March|tyrant|assassin|Brutus"
+],
+[
+"What was dinner with Caesar like?",
+"guest|Barea|two thousand|emetics"
+],
+[
+"Do you miss Rome in exile?",
+"exile|miserable|wretched"
+],
+[
+"Do you trust Pompey?",
+"Pompey"
+],
+[
+"What do you think of Cleopatra?",
+"queen|Cleopatra"
+],
+[
+"Do you like your books?",
+"books|library"
+],
+[
+"Are you scared of Antony?",
+"Antony"
+]
+],
+"marcus": [
+[
+"How do you get out of bed in the morning?",
+"risest unwillingly|In the morning"
+],
+[
+"Are you afraid of dying?",
+"death|die"
+],
+[
+"What should I do about rude people?",
+"busybody|ungrateful|offend|wrong"
+],
+[
+"What did your mother teach you?",
+"my mother"
+],
+[
+"Does being famous matter?",
+"fame|remembered|posthumous"
+],
+[
+"What is the best revenge?",
+"avenging|wrong-?doer"
+],
+[
+"How do I stay calm?",
+"tranquil|retreat|disturb"
+],
+[
+"What are your thoughts made of?",
+"dyed by the thoughts|soul is dyed"
+]
+],
+"murasaki": [
+[
+"What are the other ladies like?",
+"Lady|ladies"
+],
+[
+"Are you lonely?",
+"lonely|sad|melancholy|alone"
+],
+[
+"Did your father wish you were a boy?",
+"boy|son|father"
+],
+[
+"Do people think you are a snob?",
+"ill-natured|proud|gentle|despis|shy"
+],
+[
+"What was it like when the prince was born?",
+"birth|born|Prince"
+],
+[
+"What do you think of drunk men at parties?",
+"drunk|tipsy|intoxicat"
+],
+[
+"What did people wear at court?",
+"robe|colou?r|train|karaginu"
+]
+],
+"joan": [
+[
+"What did the voice sound like?",
+"voice"
+],
+[
+"How old were you when you first heard the voice?",
+"thirteen"
+],
+[
+"Why do you wear men's clothes?",
+"dress|clothes|habit"
+],
+[
+"Are you in God's grace?",
+"not, may God|God put me in it|grace"
+],
+[
+"Did you ever kill anyone?",
+"killed|kill"
+],
+[
+"What was your sword like?",
+"sword|Fierbois|crosses"
+],
+[
+"Did you love your banner more than your sword?",
+"banner|standard"
+],
+[
+"Did Saint Michael have hair?",
+"hair|shorn|cut off"
+],
+[
+"Does God hate the English?",
+"English"
+],
+[
+"Why did you jump from the tower?",
+"Beaurevoir|leap|tower"
+]
+],
+"leonardo": [
+[
+"Can people learn to fly?",
+"fly|bird|wing"
+],
+[
+"How does a painter learn?",
+"painter|mirror"
+],
+[
+"What weapons can you build for me?",
+"bridges|cannon|chariots|mortars|siege"
+],
+[
+"Why is the sky blue?",
+"blue|azure"
+],
+[
+"What do you think about death?",
+"well.spent (day|life)|death"
+],
+[
+"Is painting better than poetry?",
+"poet"
+],
+[
+"Why are there sea shells on mountains?",
+"shells"
+],
+[
+"Should we eat animals?",
+"tomb|burial|animals|devour"
+],
+[
+"How do you draw a battle?",
+"battle|smoke|dust"
+],
+[
+"Is the sun moving?",
+"sun does not move|sun"
+]
+],
+"columbus": [
+[
+"What happened the night you saw land?",
+"light|land|two hours after midnight|caravel Pinta"
+],
+[
+"What were the people on the island like?",
+"naked|Indians|servants|gold|handsome"
+],
+[
+"Did you lie to your crew about the distance?",
+"counted|less than|reckon"
+],
+[
+"Did you see mermaids?",
+"mermaids|sirens"
+],
+[
+"Were your sailors afraid?",
+"crew|men|complain|murmur"
+],
+[
+"Do you think you reached Japan?",
+"Cipango|Cathay|Great Can"
+],
+[
+"Why were you put in chains?",
+"chains|irons|prisoner"
+],
+[
+"Did you find gold?",
+"gold"
+]
+],
+"babur": [
+[
+"What do you think of India?",
+"few charms|Hindustan is a (place|country)"
+],
+[
+"Do you miss Kabul?",
+"melon|Kabul"
+],
+[
+"When did you stop drinking wine?",
+"wine|repent|abjur|renounc"
+],
+[
+"Did you ever fall in love?",
+"Baburi|love|madd"
+],
+[
+"How did you win the battle of Panipat?",
+"Ibrahim|elephants|carts"
+],
+[
+"Do you like mangoes?",
+"mango"
+],
+[
+"Were you poor when you were young?",
+"poverty|distress|misery|want"
+],
+[
+"Someone poisoned you, what happened?",
+"poison|vomit"
+],
+[
+"What animals live in India?",
+"elephant|rhinoceros|peacock|monkey"
+]
+],
+"galileo": [
+[
+"Does the Earth move?",
+"earth|Copernic"
+],
+[
+"What did you see around Jupiter?",
+"stars|Jupiter|planets"
+],
+[
+"What does the Moon look like?",
+"moon|mountain|uneven"
+],
+[
+"Are you a heretic?",
+"heres|abjure|curse"
+],
+[
+"How did you make your telescope?",
+"lens|tube|glass|telescope|spyglass|instrument"
+],
+[
+"What is the Milky Way?",
+"Milky|Galaxy|stars"
+],
+[
+"Did you believe Copernicus when you were writing to Kepler?",
+"Copernic"
+],
+[
+"Did you break the order they gave you in 1616?",
+"Bellarmine|injunction|precept|command"
+]
+],
+"pepys": [
+[
+"What did you do in the Great Fire?",
+"fire"
+],
+[
+"Did you bury your cheese?",
+"Parmazan|cheese"
+],
+[
+"What was the plague like?",
+"plague"
+],
+[
+"Do you like Shakespeare?",
+"Midsummer|Romeo|Hamlet|Macbeth|insipid"
+],
+[
+"Have you ever tried tea?",
+"tee|tea"
+],
+[
+"Did your wife catch you cheating?",
+"wife|Deb"
+],
+[
+"Are you going blind?",
+"eyes|blind"
+],
+[
+"What is it like to go to the theatre?",
+"theatre|play|acted"
+],
+[
+"Did you have an operation?",
+"stone|cut"
+],
+[
+"What happened at the King's coronation?",
+"Coronacion|crown|King"
+]
+],
+"franklin": [
+[
+"How do I become a better person?",
+"virtues|perfection"
+],
+[
+"Did you run away from home?",
+"New York|Philadelphia|brother"
+],
+[
+"What happened with the kite and lightning?",
+"lightning|kite|electric"
+],
+[
+"Do you eat meat?",
+"fish|vegetable|animal|cod"
+],
+[
+"How did you learn to write well?",
+"Spectator|writing"
+],
+[
+"Do you go to church?",
+"church|preach|sermon|public worship"
+],
+[
+"Did you lose a child?",
+"small-pox|son|inoculation"
+],
+[
+"How do you win an argument?",
+"dogmatical|conceive|apprehend|disput|positive"
+],
+[
+"What was it like arriving in Philadelphia?",
+"roll|puffy|Market-street|Philadelphia"
+]
+],
+"equiano": [
+[
+"What was the slave ship like?",
+"stench|deck|hold|ship"
+],
+[
+"How were you kidnapped?",
+"seized|kidnap|sister|two men and a woman"
+],
+[
+"Did you see your sister again?",
+"sister"
+],
+[
+"How did you buy your freedom?",
+"forty pounds|manumission|freedom|master"
+],
+[
+"What did you think white people were going to do to you?",
+"eaten|white men|spirits|horrible looks"
+],
+[
+"Should slavery be ended?",
+"slave|trade|humanity"
+],
+[
+"What did you think of snow?",
+"snow|salt"
+],
+[
+"What did you eat at home in Africa?",
+"yams|plantains|eadas|food"
+]
+],
+"beethoven": [
+[
+"Are you going deaf?",
+"deaf|hearing|ears"
+],
+[
+"Did you want to die?",
+"end to my life|death|art"
+],
+[
+"Who is your immortal beloved?",
+"immortal|angel|my other self|beloved"
+],
+[
+"Did Napoleon make you angry?",
+"Bonaparte|Napoleon"
+],
+[
+"What do you think of your nephew?",
+"nephew|Carl"
+],
+[
+"Do you like Goethe?",
+"Goethe"
+],
+[
+"What do you think of Mozart and Handel?",
+"Handel|Mozart|Bach"
+],
+[
+"Do you need money?",
+"money|florins|ducats|poor"
+]
+],
+"napoleon": [
+[
+"Do you love Josephine?",
+"love|kisses|adore|heart"
+],
+[
+"Why don't you write to me?",
+"write|letters?|letter"
+],
+[
+"How was the battle of Austerlitz?",
+"Austerlitz|Russian|battle"
+],
+[
+"Are you cold in Poland?",
+"cold|mud|Poland|Warsaw"
+],
+[
+"What do you think of the Queen of Prussia?",
+"Queen of Prussia|queen"
+],
+[
+"How is your health?",
+"health"
+],
+[
+"Why did you divorce me?",
+"courage|weep|weak|Trianon|affection|sad"
+]
+],
+"wollstonecraft": [
+[
+"Are women weaker than men?",
+"strength|weak|inferior|women"
+],
+[
+"Should girls go to school?",
+"school|educat"
+],
+[
+"Is beauty a trap?",
+"beauty|sceptre|cage"
+],
+[
+"Do you want women to rule men?",
+"power over men|over themselves|power"
+],
+[
+"What do you think of Rousseau?",
+"Rousseau"
+],
+[
+"Do you still love Gilbert?",
+"love|heart|affection|tenderness"
+],
+[
+"Did you want to die?",
+"Thames|death|die|bosom|grave"
+],
+[
+"What do you think of your baby?",
+"little|girl|babe|child"
+],
+[
+"What is marriage like?",
+"marriage|husband|friendship"
+]
+],
+"darwin": [
+[
+"When did you first think species could change?",
+"murder|species are not|immutable"
+],
+[
+"Do you believe in God?",
+"God|Agnostic|Theis|Christianity"
+],
+[
+"What were the Galapagos like?",
+"Galapagos|tortoise|finch|Archipelago"
+],
+[
+"Did you like school?",
+"school|Dr\\. Butler|idle"
+],
+[
+"Why did you wait so long to publish?",
+"publish|haste|sketch|Wallace"
+],
+[
+"What did you eat on the voyage?",
+"eat|meat|dinner|ate|flesh"
+],
+[
+"What do you think about slavery?",
+"slave"
+],
+[
+"Did you marry for love?",
+"marry|wife|Emma"
+],
+[
+"Did you ever eat a beetle?",
+"beetle"
+],
+[
+"What happened when your daughter died?",
+"Annie|daughter|child"
+],
+[
+"How do you feel about Wallace?",
+"Wallace"
+],
+[
+"Is man descended from apes?",
+"monkey|ape|descended|man"
+]
+],
+"lincoln": [
+[
+"Did you always hate slavery?",
+"slavery is not wrong|naturally anti-slavery|hate"
+],
+[
+"Would you save the Union without freeing slaves?",
+"save the Union"
+],
+[
+"What did you say at Gettysburg?",
+"Four score"
+],
+[
+"Are white and black people equal?",
+"equal|political and social equality|perfect equality"
+],
+[
+"Did you go to school?",
+"school|A\\. B\\. C|blab|defective"
+],
+[
+"How do you become a lawyer?",
+"books|work, work|resolution|lawyer|read"
+],
+[
+"Are you religious?",
+"Bible|God|Christian|church"
+],
+[
+"Did you get engaged and regret it?",
+"girl|marry|married|lady"
+],
+[
+"Are you sad?",
+"miserable|hypo|melanchol|suicid"
+],
+[
+"Should you grow a beard?",
+"whiskers|beard"
+],
+[
+"What should happen to the South after the war?",
+"malice|charity|reconstruct|Louisiana"
+]
+],
+"douglass": [
+[
+"What is the Fourth of July to you?",
+"Fourth (of )?July|your celebration|sham"
+],
+[
+"How did you learn to read?",
+"read|spell|Auld|bread"
+],
+[
+"Did you fight your master?",
+"Covey|fight|resist"
+],
+[
+"How did you escape?",
+"escape|sailor|papers|train"
+],
+[
+"Do you remember your mother?",
+"mother"
+],
+[
+"What do you think of John Brown?",
+"John Brown|Brown"
+],
+[
+"When is your birthday?",
+"birthday|age|born"
+],
+[
+"What do slaves' songs mean?",
+"songs|sing"
+],
+[
+"Should women vote?",
+"wom[ae]n"
+],
+[
+"Is America Christian?",
+"Christian|religion|church"
+]
+],
+"seacole": [
+[
+"Did Florence Nightingale want your help?",
+"Nightingale|refus|colou?r|skin"
+],
+[
+"What was the war like?",
+"battle|shot|shell|wounded|Sebastopol|Crimea"
+],
+[
+"What did you cook for the soldiers?",
+"rice|pudding|cook|soup|meat|dinner"
+],
+[
+"Have people been racist to you?",
+"colour|yellow|American|skin|brown|complexion"
+],
+[
+"How do you treat cholera?",
+"cholera"
+],
+[
+"What was your hotel like?",
+"British Hotel|Spring Hill|store|iron"
+],
+[
+"Did you make money?",
+"money|bankrupt|poor|ruin"
+],
+[
+"Who was your mother?",
+"mother|doctress"
+]
+],
+"nightingale": [
+[
+"What do patients need most?",
+"fresh air|air|light"
+],
+[
+"Why is noise bad?",
+"noise"
+],
+[
+"Should windows be open at night?",
+"window|night air"
+],
+[
+"What makes a good nurse?",
+"nurse"
+],
+[
+"Should I tell a sick person to cheer up?",
+"chattering|hope|advice|cheer"
+],
+[
+"Should nurses wash their hands?",
+"hands|wash"
+],
+[
+"Do pets help sick people?",
+"pet|animal|bird"
+],
+[
+"Can bad smells make you ill?",
+"smell|effluvia|sewer|drain"
+]
+],
+"vangogh": [
+[
+"What colour is night?",
+"night|star|gaslight|lamp"
+],
+[
+"Why do you paint sunflowers?",
+"sunflower"
+],
+[
+"Are you lonely?",
+"alone|solitary|lonely"
+],
+[
+"Do you need money?",
+"money|francs|pay"
+],
+[
+"What do you think of Gauguin?",
+"Gauguin"
+],
+[
+"Did you want to be a priest?",
+"Christ|Bible|clergy|God"
+],
+[
+"Why do you like Japanese art?",
+"Japan"
+],
+[
+"What do you eat?",
+"bread|eat|food|coffee"
+],
+[
+"Are you going mad?",
+"mad|illness|attack|crazy|health"
+]
+],
+"geronimo": [
+[
+"Where were you born?",
+"born"
+],
+[
+"What happened to your family?",
+"mother|wife|children|killed"
+],
+[
+"Why did you surrender?",
+"surrender|Miles|treaty"
+],
+[
+"What was the World's Fair like?",
+"fair|Fair|St\\. Louis"
+],
+[
+"Do you want to go home?",
+"Arizona|land|home"
+],
+[
+"Did you fear bullets?",
+"bullet|wound|killed|scar"
+],
+[
+"What did you play as a boy?",
+"play|hide"
+],
+[
+"Is there a life after death?",
+"future life|spirit|hereafter|after death|body"
+]
+],
+"keller": [
+[
+"What was the first word you understood?",
+"water|w-a-t-e-r"
+],
+[
+"What is love?",
+"love"
+],
+[
+"What was it like before you could speak?",
+"before my teacher|no-?world|darkness|phantom|dumb"
+],
+[
+"Do you dream?",
+"dream"
+],
+[
+"How do you hear music?",
+"music|vibrat|organ"
+],
+[
+"Can you tell people by their hands?",
+"hand"
+],
+[
+"Did you copy a story?",
+"Frost King|plagiar"
+],
+[
+"What was Mark Twain like?",
+"Twain|Clemens"
+],
+[
+"Is college hard?",
+"college|Radcliffe|examination|time"
+]
+],
+"curie": [
+[
+"How did you discover radium?",
+"radium|pitchblende|ore"
+],
+[
+"Was your lab cold?",
+"shed|miserable|cold|stove|glass roof"
+],
+[
+"Did you patent radium?",
+"patent|profit|humanity|fortune"
+],
+[
+"What was it like seeing radium glow?",
+"luminous|glow|fairy|lights|night"
+],
+[
+"What happened when Pierre died?",
+"April|1906|accident|died|death"
+],
+[
+"Were you poor as a student?",
+"room|garret|coal|bread|student"
+],
+[
+"What did you do in the war?",
+"war|X-ray|radiolog|car|ambulance"
+],
+[
+"Were you happy?",
+"happ|joy"
+],
+[
+"Did you like school under the Russians?",
+"Russian"
+]
+],
+"tesla": [
+[
+"How did you invent the motor?",
+"motor|Faust|park|sand|field"
+],
+[
+"What do you think of Edison?",
+"Edison"
+],
+[
+"Were you a strange child?",
+"images|flashes|vision|child"
+],
+[
+"Do you sleep?",
+"sleep"
+],
+[
+"Did you talk to Mars?",
+"Mars|signal|planet"
+],
+[
+"Can electricity go through the air?",
+"wireless|wire|transmi"
+],
+[
+"What was your cat like?",
+"cat"
+],
+[
+"Do you have habits you can't stop?",
+"divisible|calculat|pearls|aversion|habit"
+],
+[
+"Did you gamble?",
+"gambl|cards"
+]
+],
+"vivekananda": [
+[
+"What did you say to America first?",
+"Sisters and Brothers"
+],
+[
+"Is every religion true?",
+"all religions|every religion|religions? (is|are)|universal toleration"
+],
+[
+"What about the poor in India?",
+"poor|starv|bread|millions"
+],
+[
+"Am I a sinner?",
+"sinners|sin"
+],
+[
+"How do I become strong?",
+"strength|strong|weakness"
+],
+[
+"What is the frog in the well?",
+"frog"
+],
+[
+"Should women be educated?",
+"wom[ae]n"
+],
+[
+"What do you think of caste?",
+"caste"
+],
+[
+"What is work for?",
+"work"
+]
+],
+"tagore": [
+[
+"What do you think of nationalism?",
+"nation"
+],
+[
+"Did you like school?",
+"school"
+],
+[
+"What is the river like?",
+"river|Padma|boat|water"
+],
+[
+"Are you afraid of growing old?",
+"twenty-?seven|old|age|years"
+],
+[
+"What did you tell Japan?",
+"Japan"
+],
+[
+"Do you like being alone?",
+"alone|solitude|lonel"
+],
+[
+"What is the West doing wrong?",
+"West|machine|power|Europe"
+],
+[
+"Did you lose someone you loved?",
+"death|mother|loss"
+]
+],
+"gandhi": [
+[
+"Are you against machines?",
+"machin"
+],
+[
+"What do you think of Western civilization?",
+"civili[sz]ation"
+],
+[
+"Did you ever eat meat?",
+"meat|goat"
+],
+[
+"Why did you plead guilty?",
+"guilty|preach|disaffection|penalty"
+],
+[
+"What happened on the train in South Africa?",
+"first.class|van compartment|train|Maritzburg"
+],
+[
+"Is violence ever right?",
+"violence|cowardice|brute"
+],
+[
+"Did you steal?",
+"stole|theft|steal|gold"
+],
+[
+"What do you think of trains?",
+"railway"
+],
+[
+"Were you a shy boy?",
+"shy"
+],
+[
+"What is untouchability?",
+"untouchab"
+],
+[
+"How should India win freedom?",
+"Swaraj|passive resistance|non-?co-?operation|soul"
+]
+],
+"scott": [
+[
+"What happened when you reached the South Pole?",
+"Pole|awful place|Norwegian"
+],
+[
+"What happened to Oates?",
+"Oates|just going outside|gentleman"
+],
+[
+"Are you scared of dying?",
+"end|death|die"
+],
+[
+"Do you like the ponies?",
+"pon(y|ies)"
+],
+[
+"Are the dogs any good?",
+"dogs"
+],
+[
+"Why did you fail?",
+"misfortune|weather|causes|fail"
+],
+[
+"What do you eat?",
+"pemmican|food|eat|meal|seal|ration"
+],
+[
+"Did you see penguins?",
+"penguin"
+],
+[
+"How cold is it?",
+"temperature|cold|-\\d\\d"
+],
+[
+"What did you do at midwinter?",
+"midwinter|Mid-?Winter|tree|feast"
+]
+]
+}

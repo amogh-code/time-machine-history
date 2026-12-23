@@ -1,0 +1,18 @@
+{
+  "name": "time-machine-history",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plug into the past: 30 people who answer only in their own recorded words.",
+  "author": "Amogh Sai Krishnan",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build/packs.ts && sh build/app.sh",
+    "test": "node --test test/*.ts",
+    "start": "cd public && python3 -m http.server 8123"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "ashoka",
+  "name": "Ashoka",
+  "short": "Ashoka",
+  "born": -303,
+  "died": -231,
+  "what": "emperor",
+  "where": "Pataliputra, India",
+  "font": "brahmi"
+ },
+ {
+  "id": "socrates",
+  "name": "Socrates",
+  "short": "Socrates",
+  "born": -469,
+  "died": -398,
+  "what": "asked questions",
+  "where": "Athens",
+  "font": "greek"
+ },
+ {
+  "id": "cicero",
+  "name": "Marcus Tullius Cicero",
+  "short": "Cicero",
+  "born": -105,
+  "died": -42,
+  "what": "lawyer, politician",
+  "where": "Rome",
+  "font": "roman"
+ },
+ {
+  "id": "marcus",
+  "name": "Marcus Aurelius",
+  "short": "Marcus",
+  "born": 121,
+  "died": 180,
+  "what": "emperor",
+  "where": "Rome",
+  "font": "roman"
+ },
+ {
+  "id": "murasaki",
+  "name": "Murasaki Shikibu",
+  "short": "Murasaki",
+  "born": 973,
+  "died": 1014,
+  "what": "novelist",
+  "where": "Kyoto",
+  "font": "brush"
+ },
+ {
+  "id": "joan",
+  "name": "Joan of Arc",
+  "short": "Joan",
+  "born": 1412,
+  "died": 1431,
+  "what": "soldier",
+  "where": "Rouen",
+  "font": "black"
+ },
+ {
+  "id": "leonardo",
+  "name": "Leonardo da Vinci",
+  "short": "Leonardo",
+  "born": 1452,
+  "died": 1519,
+  "what": "painter, engineer",
+  "where": "Milan",
+  "font": "venice"
+ },
+ {
+  "id": "columbus",
+  "name": "Christopher Columbus",
+  "short": "Columbus",
+  "born": 1451,
+  "died": 1506,
+  "what": "sailor",
+  "where": "At sea",
+  "font": "venice"
+ },
+ {
+  "id": "babur",
+  "name": "Babur",
+  "short": "Babur",
+  "born": 1483,
+  "died": 1530,
+  "what": "founder of the Mughals",
+  "where": "Kabul",
+  "font": "venice"
+ },
+ {
+  "id": "galileo",
+  "name": "Galileo Galilei",
+  "short": "Galileo",
+  "born": 1564,
+  "died": 1642,
+  "what": "astronomer",
+  "where": "Florence",
+  "font": "venice"
+ },
+ {
+  "id": "pepys",
+  "name": "Samuel Pepys",
+  "short": "Pepys",
+  "born": 1633,
+  "died": 1703,
+  "what": "kept a secret diary",
+  "where": "London",
+  "font": "fell"
+ },
+ {
+  "id": "franklin",
+  "name": "Benjamin Franklin",
+  "short": "Franklin",
+  "born": 1706,
+  "died": 1790,
+  "what": "printer, inventor",
+  "where": "Philadelphia",
+  "font": "caslon"
+ },
+ {
+  "id": "equiano",
+  "name": "Olaudah Equiano",
+  "short": "Equiano",
+  "born": 1745,
+  "died": 1797,
+  "what": "freed himself",
+  "where": "London",
+  "font": "caslon"
+ },
+ {
+  "id": "wollstonecraft",
+  "name": "Mary Wollstonecraft",
+  "short": "Wollstonecraft",
+  "born": 1759,
+  "died": 1797,
+  "what": "writer",
+  "where": "London",
+  "font": "caslon"
+ },
+ {
+  "id": "napoleon",
+  "name": "Napoleon Bonaparte",
+  "short": "Napoleon",
+  "born": 1769,
+  "died": 1821,
+  "what": "emperor, husband",
+  "where": "Paris",
+  "font": "didot"
+ },
+ {
+  "id": "beethoven",
+  "name": "Ludwig van Beethoven",
+  "short": "Beethoven",
+  "born": 1770,
+  "died": 1827,
+  "what": "composer",
+  "where": "Vienna",
+  "font": "didot"
+ },
+ {
+  "id": "seacole",
+  "name": "Mary Seacole",
+  "short": "Seacole",
+  "born": 1805,
+  "died": 1881,
+  "what": "ran a hotel in a war",
+  "where": "Crimea",
+  "font": "clarendon"
+ },
+ {
+  "id": "darwin",
+  "name": "Charles Darwin",
+  "short": "Darwin",
+  "born": 1809,
+  "died": 1882,
+  "what": "naturalist",
+  "where": "Down, England",
+  "font": "old"
+ },
+ {
+  "id": "lincoln",
+  "name": "Abraham Lincoln",
+  "short": "Lincoln",
+  "born": 1809,
+  "died": 1865,
+  "what": "president",
+  "where": "Washington",
+  "font": "clarendon"
+ },
+ {
+  "id": "douglass",
+  "name": "Frederick Douglass",
+  "short": "Douglass",
+  "born": 1818,
+  "died": 1895,
+  "what": "escaped slavery",
+  "where": "Rochester, New York",
+  "font": "clarendon"
+ },
+ {
+  "id": "nightingale",
+  "name": "Florence Nightingale",
+  "short": "Nightingale",
+  "born": 1820,
+  "died": 1910,
+  "what": "nurse",
+  "where": "London",
+  "font": "old"
+ },
+ {
+  "id": "geronimo",
+  "name": "Geronimo",
+  "short": "Geronimo",
+  "born": 1829,
+  "died": 1909,
+  "what": "Apache leader",
+  "where": "Fort Sill, Oklahoma",
+  "font": "clarendon"
+ },
+ {
+  "id": "vangogh",
+  "name": "Vincent van Gogh",
+  "short": "Van Gogh",
+  "born": 1853,
+  "died": 1890,
+  "what": "painter",
+  "where": "Arles, France",
+  "font": "old"
+ },
+ {
+  "id": "tesla",
+  "name": "Nikola Tesla",
+  "short": "Tesla",
+  "born": 1856,
+  "died": 1943,
+  "what": "inventor",
+  "where": "New York",
+  "font": "type"
+ },
+ {
+  "id": "tagore",
+  "name": "Rabindranath Tagore",
+  "short": "Tagore",
+  "born": 1861,
+  "died": 1941,
+  "what": "poet",
+  "where": "Bengal",
+  "font": "old"
+ },
+ {
+  "id": "vivekananda",
+  "name": "Swami Vivekananda",
+  "short": "Vivekananda",
+  "born": 1863,
+  "died": 1902,
+  "what": "monk",
+  "where": "Calcutta",
+  "font": "old"
+ },
+ {
+  "id": "curie",
+  "name": "Marie Curie",
+  "short": "Curie",
+  "born": 1867,
+  "died": 1934,
+  "what": "physicist, chemist",
+  "where": "Paris",
+  "font": "type"
+ },
+ {
+  "id": "scott",
+  "name": "Robert Falcon Scott",
+  "short": "Scott",
+  "born": 1868,
+  "died": 1912,
+  "what": "explorer",
+  "where": "Antarctica",
+  "font": "type"
+ },
+ {
+  "id": "gandhi",
+  "name": "Mohandas K. Gandhi",
+  "short": "Gandhi",
+  "born": 1869,
+  "died": 1948,
+  "what": "lawyer, rebel",
+  "where": "Ahmedabad",
+  "font": "type"
+ },
+ {
+  "id": "keller",
+  "name": "Helen Keller",
+  "short": "Keller",
+  "born": 1880,
+  "died": 1968,
+  "what": "writer, deaf and blind",
+  "where": "Boston",
+  "font": "type"
+ }
+]

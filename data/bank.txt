@@ -1,0 +1,246 @@
+# witness | chip | question ; other ways to ask it | words that open the passage (regex) | sentences | document (optional)
+ashoka | Your war? | Do you regret your war? ; How did you feel after conquering Kalinga? ; What happened in Kalinga? ; How many people died? | One hundred and fifty thousand | 2
+ashoka | So, regret? | Are you sorry for the people you killed? ; Do you feel guilty? | Therefore even the hundredth part | 1
+ashoka | Your people? | What are your people to you? ; Do you love your subjects? | All men are my children | 2
+ashoka | Other faiths? | Should we respect other religions? ; Which religion is right? | (For )?[Ww]hosoever praises | 1
+ashoka | Trees? | Why did you plant trees by the roads? ; What did you build? | On the roads banyan-trees | 2
+ashoka | Animals? | Should we kill animals? ; Do you eat meat? | Formerly|Here no living being | 2 | r1
+ashoka | Stone? | Why did you carve your words in stone? | For the following purpose was this rescript | 2 | p2
+ashoka | Busy? | Can people bother you at any time? ; Do you ever rest? | Reporters have to report | 2
+socrates | Death? | Are you afraid of death? ; What happens when we die? | For the fear of death is indeed | 1
+socrates | Why ask? | Why do you keep asking everyone questions? ; What are you to Athens? ; Are you annoying? | I am that gadfly | 2
+socrates | Do you know? | Do you know anything? ; Are you the wisest man? | Well, although I do not suppose|So I left him, saying | 1
+socrates | A good life? | Is it worth living without asking questions? ; What is a good life? ; Why not just stay quiet? | .*unexamined | 1
+socrates | Your sentence? | What punishment do you deserve? | .*just return | 1
+socrates | Escape? | Why don't you escape from prison? ; Should you break the law? | .*retaliate or render evil | 1
+socrates | Your family? | Do you have children? ; What about your family? | .*and I have a family | 1
+socrates | Last words? | What were your last words? | .*cock to Asclepius | 1
+socrates | Goodbye? | Any last thing to say to the court? ; How did the trial end? | The hour of departure | 2
+cicero | Grief? | How did you feel when your daughter Tullia died? ; Are you grieving? | .*(sorrow|grief).*(writ|books|literature|solitude|lonel) | 2
+cicero | Killing Caesar? | What do you think of the murder of Caesar? ; Were you glad Caesar died? | However, nothing at present gives me | 1
+cicero | Dinner with Caesar? | What was it like having Caesar to dinner? | .*course of emetics | 3
+cicero | Cleopatra? | What do you think of Cleopatra? ; Did you meet Cleopatra? | But the insolence of the queen herself | 2
+cicero | Books? | Do you like your books? | .*hoarding up my little savings | 1
+cicero | Exile? | What is exile like? ; Were you ever unhappy? | I am the most miserable man alive | 2
+cicero | Good news? | What cheers you up? ; Do letters help? | .*(delightful letter|red-letter day) | 1
+marcus | Mornings? | How do you get out of bed in the morning? | In the morning when thou risest | 3
+marcus | Rude people? | What should I do about rude people? ; How do I deal with difficult people? | Begin the morning by saying | 2
+marcus | Revenge? | What is the best revenge? | The best way of avenging | 1
+marcus | Stressed? | How do I stay calm? ; How do I find peace? ; I am stressed | Men seek retreats | 2
+marcus | Death? | Are you afraid of dying? ; What is death? | Alexander the Macedonian and his groom|Do not act as if thou wert | 1
+marcus | Fame? | Does being famous matter? ; Will I be remembered? | .*after fame is oblivion | 1
+marcus | Thoughts? | Do my thoughts change me? | Such as are thy habitual thoughts | 1
+marcus | Your mother? | What did your mother teach you? | From my mother | 1
+marcus | Time? | What is time like? | Time is like a river | 1
+murasaki | Were you clever? | Were you clever as a child? ; Did your father wish you were a boy? ; Can women learn Chinese? | When my elder brother | 3
+murasaki | Your novel? | What did the King say about your book? ; Did you write the Tale of Genji? | Once the King was listening to a reading | 2
+murasaki | Drunk lords? | What are drunk men like at parties? | They came out onto the bridge and were very drunk|.*intoxicated men | 2
+murasaki | Lonely? | Are you lonely? ; Are you sad? | .*melancholy years | 1
+murasaki | A prince! | What was it like when the prince was born? | We said, "Tears are not suitable|.*safely delivered | 2
+murasaki | Gossip? | Do you gossip? ; What are the other ladies like? | It is hard to decide | 2
+murasaki | Snobs? | What do people think of you? ; Are you shy? | .*(did not think|ill-natured|never thought).* | 2
+joan | The voice? | How old were you when you first heard the voice? ; Did you hear voices? ; Who spoke to you? | .*thirteen | 2
+joan | God's grace? | Are you in God's grace? ; Are you sure God loves you? | .*If I am not, may God | 2
+joan | Men's clothes? | Why do you wear men's clothes? | .*Because it is more lawful | 2
+joan | Two popes? | Which Pope is the true one? ; Who is the true Pope? | “Are there two of them | 1
+joan | Speak English? | Do your saints speak English? ; Did Saint Margaret speak English? | “Why should she speak English | 1
+joan | Naked angels? | Was the angel naked? ; What did Saint Michael wear? | “Do you think God has not | 1
+joan | Kill anyone? | Did you ever kill anyone? | It was I, myself, who bore|.*I have never killed any | 1
+joan | Sword or banner? | Did you love your banner more than your sword? | .*forty times better | 1
+joan | The English? | Does God hate the English? | .*love or hate God may have | 1
+joan | The tower? | Why did you jump from the tower? | .*(would rather have died|people of Compi.gne, all) | 2
+joan | Afraid? | Were you afraid of the voice? ; What did you do when you heard it? | The first time that I heard this Voice | 1
+leonardo | Can we fly? | Will people ever fly? ; Did you build a flying machine? | The great bird will take | 1
+leonardo | A good death? | Are you afraid of death? ; What is a good life? | As a day well spent | 1
+leonardo | Poets? | Is painting better than poetry? | And if you call painting dumb poetry | 3
+leonardo | Secrets? | Can you keep a secret? | This is what happens to him who opens his mouth | 2
+leonardo | Sea shells? | Why are there sea shells on mountains? | .*mountains of Parma and Piacenza | 1
+leonardo | Learn to paint? | How do I learn to paint? ; How should I start drawing? | The youth should first learn | 2
+leonardo | Blue sky? | Why is the sky blue? | I say that the bl?u?e?.*(atmosphere|air)|.*azure we see in the (atmosphere|air) | 2
+leonardo | Bored? | How do I use my time well? ; Is life too short? | Life if well spent | 1
+leonardo | Friends? | How should I treat a friend? | Reprove your friend | 1
+columbus | Land! | What happened the night you saw land? ; Who saw America first? | At two hours after midnight the land | 1
+columbus | The people? | What were the people there like? ; How did you treat the islanders? | .*good servants|.*They should be good | 2
+columbus | The lie? | Did you lie to your crew about the distance? | .*(reckon|count).*less.*(crew|people|men|long) | 1
+columbus | Mermaids? | Did you see mermaids? | .*(mermaids|sirens) | 1
+columbus | Afraid? | Were your sailors afraid? ; Did your crew want to go home? | .*crew began to murmur | 1
+columbus | Japan? | Did you think you were in Japan? ; Where did you think you were? | .*(island of Cipango).*(gold|Can)|.*(believe|think|must be).*Cipango | 1
+columbus | Chains? | Why were you put in chains? ; Were you arrested? | When he heard this, he seized Don Diego | 1
+columbus | Gold? | What do you want? ; Do you care about gold? | .*[Gg]old (is most excellent|constitutes|is the most) | 1
+babur | India? | What do you think of India? | Hindustan is a country of few charms | 2
+babur | Homesick? | Do you miss Kabul? ; Are you homesick? | .*melon.*(wept|weep|cr[iy]|tears|affect) | 1
+babur | First love? | Did you ever fall in love? | In those leisurely days I discovered|From time to time Baburi used to come | 2
+babur | Wine? | Why did you stop drinking? ; Do you drink wine? | .*Through renouncement of wine|Through renouncement | 1
+babur | Homeless? | Were you ever poor? ; Were you ever homeless? | This uncertainty and want of house | 2
+babur | Poisoned? | Someone poisoned you, what happened? | .*(vomit) | 2
+babur | Mangoes? | Do you like mangoes? | .*[Mm]ango.*(good|best|excellent) | 1
+babur | How many tongues? | How many languages do people speak in Kabul? ; What is Kabul like? | Eleven or twelve tongues | 2
+galileo | Earth moves? | Does the Earth move? ; Is the Sun the centre? ; Do you agree with Copernicus? | .*opinion of Copernicus|.*Copernic.*(years|adopted|accepted|follower) | 1
+galileo | And in court? | Do you take it back? ; Are you a heretic? ; Did you say you were wrong? ; Do you abjure? | Therefore, desiring to remove from the minds | 1
+galileo | Jupiter? | What did you see around Jupiter? | On the 7th day of January | 2
+galileo | The Moon? | What does the Moon look like? ; Is the Moon smooth? | These spots have never been observed | 1
+galileo | Milky Way? | What is the Milky Way? | .*(Galaxy|Milky Way).*(mass|stars|cluster) | 1
+galileo | Telescope? | How did you make your telescope? | .*(report reached|Dutchman) | 2
+galileo | So many stars? | How many stars are there? | .*(stars).*(countless|innumerable|number|ten times|five hundred) | 1
+pepys | The Great Fire? | What did you do in the Great Fire? ; Who burned London? ; What was the fire of London like? | .*(infinite great fire|horrid malicious bloody flame) | 2
+pepys | Your cheese? | Did you bury your cheese? | .*Parmazan | 1
+pepys | The plague? | What was the plague like? | .*(red cross upon the doors|cross upon the doors) | 1
+pepys | Shakespeare? | Do you like Shakespeare? | .*most insipid ridiculous play | 1
+pepys | Theatre? | Do you like the theatre? ; What was the worst play you saw? | .*the (worst|silliest|most ridiculous) (play )?that ever I saw|.*play.*(worst|silliest).*in my life | 1
+pepys | Caught? | Did your wife catch you cheating? ; Were you faithful to your wife? | .*combed by Deb | 2
+pepys | Your eyes? | Are you going blind? ; Why did you stop writing? | .*(not being able to do it any longer|as good as to undo my eyes|undo my eyes) | 1
+pepys | A hanging? | Did you ever see an execution? | .*as cheerful as any man could do in that condition | 1
+pepys | A wig? | Do you wear a wig? | .*(cut off my haire|cutt? off my hair|haire cut off|parting with my (own )?hair) | 1
+franklin | Be better? | How do I become a better person? ; How do I build good habits? | .*arriving at moral perfection | 1
+franklin | Meat? | Do you eat meat? ; Are you a vegetarian? | I balanc.d some time between principle | 2
+franklin | Lightning? | What happened with the kite and lightning? | .*(kite).* | 1
+franklin | Your son? | Did you lose a child? ; Should I vaccinate my children? | In 1736 I lost one of my sons|.*lost one of my sons | 2
+franklin | Win arguments? | How do you win an argument? | .*(I conceive|I apprehend).*imagine | 1
+franklin | Broke? | What was it like arriving in Philadelphia? ; Were you ever poor? | .*(three great puffy rolls|great puffy) | 2
+franklin | Proud? | Are you proud? ; Are you humble? | .*proud of my humility | 1
+franklin | Church? | Do you go to church? ; Do you believe in God? | .*(never was without some religious|I never doubted) | 1
+equiano | The ship? | What was the slave ship like? ; What was it like below deck? | .*(stench of the hold|loathsomeness of the stench|salutation in my nostrils) | 1
+equiano | White men? | What did you think when you saw the white men? ; Were you scared on the ship? | I asked them if we were not to be eaten | 2
+equiano | Kidnapped? | How were you kidnapped? | One day, when all our people|.*two men and a woman | 2
+equiano | Your sister? | Did you see your sister again? | .*(gave a loud shriek|ran into my arms) | 2
+equiano | Freedom? | How did it feel to be free? ; How did you buy your freedom? | This gave me new life and spirits | 1
+equiano | Snow? | What did you think of snow? | One morning, when I got upon deck | 2
+equiano | White traders? | What would you say to slave traders? ; Is slavery evil? | O, ye nominal Christians | 2
+equiano | A book? | What did you think of books? ; Did you try to talk to a book? | .*(talk to the books|talked to it|put my ears) | 1
+beethoven | Deaf? | Are you going deaf? ; What is it like losing your hearing? | .*(I am deaf|speak louder|shout) | 2
+beethoven | Dark days? | Did you ever want to die? ; What kept you going? | .*(art).*(withheld|held me back|deterred|stayed my hand)|.*end to my life | 2
+beethoven | Napoleon? | What do you think of Napoleon? ; Will you write music for Napoleon? | .*Bonaparte has concluded | 1
+beethoven | Your nephew? | What do you think of your nephew? | .*(nephew).*(love|heart|pain|anxi|dear) | 1
+beethoven | Critics? | What do you think of critics? | As for the Leipzig oxen | 1
+beethoven | Handel? | Who was the best composer? ; Do you like Handel? | .*Handel | 1
+beethoven | Bad mood? | Are you grumpy? ; Can you say sorry? | .*(forgive me|Forgive me).* | 1
+wollstonecraft | Girls and school? | Should girls go to school? ; Should boys and girls learn together? | .*(day.schools|boys and girls might|boys and girls) | 1
+wollstonecraft | Rule men? | Do you want women to rule over men? ; What do women want? | I do not wish them to have power over men | 1
+wollstonecraft | Beauty? | Is beauty a trap? | .*beauty is woman.s sceptre | 1
+wollstonecraft | Are women weak? | Are women weaker than men? | .*(rendered weak and wretched|weak and wretched) | 1
+wollstonecraft | Tyrants? | What do you think of kings? ; Who are the tyrants? | In this style, argue tyrants | 1
+wollstonecraft | Heartbroken? | Did you want to die? ; Did he break your heart? | But I shall plunge into the Thames | 1
+wollstonecraft | Your baby? | What is your baby like? | .*(our little girl|little girl).*(teeth|laugh|dance|kiss|play) | 1
+wollstonecraft | Marriage? | What is marriage like? ; Should I marry for love? | .*[Ff]riendship.*(marriage|love)|.*marriage.*friendship | 1
+napoleon | Josephine? | Do you love Josephine? ; Are you romantic? | .*(million|thousand|burning) kisses | 1
+napoleon | Jealous? | Are you jealous? ; Why do you want to read her letters? | I swear that it is not because I am jealous | 3
+napoleon | Austerlitz? | How was the battle of Austerlitz? ; What was your greatest battle? | The battle of Austerlitz is the grandest | 2
+napoleon | Mud? | Where do you sleep on campaign? ; What is war like? ; Are you cold? | I received your letter in a wretched barn | 1
+napoleon | Crying? | What do you do when Josephine cries? ; Are you kind to your wife? | I hear you are always weeping | 2
+napoleon | Fat? | Are you getting fat? | I again assure you, I was never | 1
+darwin | Apes? | Are we descended from apes? | We thus learn that man is descended|.*hairy.*quadruped | 1
+darwin | A murder? | When did you first think species could change? ; Did you keep evolution secret? | .*confessing a murder | 1
+darwin | God? | Do you believe in God? | .*content to remain an Agnostic|.*Agnostic | 1
+darwin | School? | Did you like school? ; Were you clever at school? | Nothing could have been worse for the development|.*rat-catching | 1
+darwin | A beetle?! | Did you ever eat a beetle? ; Do you like beetles? | .*popped the one which I held | 2
+darwin | Your daughter? | What happened when your daughter died? ; Tell me about Annie | .*How well I remember your feeling, when we lost Annie | 2
+darwin | Finches? | What were the Galapagos like? ; What did the finches teach you? | Seeing this gradation and diversity | 1
+darwin | Slavery? | What do you think about slavery? | I thank God, I shall never again visit|.*slave-country | 1
+darwin | Beaten to it? | How did you feel when Wallace had the same idea? | .*(all my originality|never saw a more striking coincidence) | 1
+darwin | Marry? | Should I marry? ; Did you marry for love? | .*(she is so good|my greatest blessing|I marvel at my good fortune) | 1
+darwin | Hate everyone? | Do you have bad days? ; Are you ever grumpy? | .*(hate everybody|hate myself|very poorly today|hate them) | 1
+lincoln | Slavery? | Did you always hate slavery? ; Is slavery wrong? | .*[Ii]f slavery is not wrong|I am naturally anti.?slavery | 2
+lincoln | Save the Union? | Would you save the Union without freeing slaves? ; Is the war about slavery? | .*If I could save the Union without freeing any slave | 1
+lincoln | Equal? | Are white and black people equal? ; Were you a racist? | .*bringing about in any way the social and political equality | 1
+lincoln | Gettysburg? | What did you say at Gettysburg? | Four score and seven | 1
+lincoln | A beard? | Should you grow a beard? ; Do you like beards? | As to the whiskers | 1
+lincoln | School? | Did you go to school? | I have not been to school since | 2
+lincoln | Sad? | Are you sad? ; Were you ever depressed? | .*most miserable man living | 2
+lincoln | God's side? | Is God on your side? | .*[Bb]oth read the same Bible | 2
+lincoln | Forgive? | What should happen to the South after the war? | With malice toward none | 1
+lincoln | Your looks? | What do you look like? ; How tall are you? | .*(six feet four|in height) | 1
+douglass | July 4th? | What is the Fourth of July to you? ; Do you celebrate the 4th of July? | .*What, to the American slave|.*To him,? your celebration is a sham | 2
+douglass | Reading? | How did you learn to read? | .*(little white boys whom I met) | 2
+douglass | You fought back? | Did you fight your master? | .*(from whence came the spirit|resolved to fight).* | 1
+douglass | Birthday? | When is your birthday? ; How old are you? | I have no accurate knowledge of my age | 2
+douglass | Your mother? | Do you remember your mother? | .*never saw my mother, to know her | 2
+douglass | Songs? | Were slaves singing because they were happy? ; What do the songs mean? | Slaves sing most when they are most unhappy | 2
+douglass | Free! | How did it feel to be free? | .*(felt as one may imagine the unarmed mariner|escaped a den of hungry lions) | 1
+douglass | Love a master? | What would you say to your old master? | .*(I am your fellow.man, but not your slave|will ever hold you) | 1
+seacole | Rejected? | Did they want your help in the war? ; Did Florence Nightingale want your help? ; Was it racism? | .*(American prejudices against colour|blood flowed beneath a somewhat duskier) | 1
+seacole | To racists? | What do you say to racists? ; Have people been rude about your skin? | .*general reformation of American manners | 1
+seacole | Under fire? | What was the war like? ; Were you ever shot at? | .*([Ll]ie down, mother) | 2
+seacole | Pudding? | What did you cook for the soldiers? | .*rice.pudding | 1
+seacole | Cholera? | How do you treat cholera? | .*(mustard).* | 1
+seacole | The call? | Why did you go to the war? | .*(I made up my mind|determined).*(Crimea|army|war) | 1
+seacole | Broke? | Did you make money? | .*(poorer|bankrupt|ruin).* | 1
+nightingale | Fresh air? | What do patients need most? ; Should windows be open? | .*TO KEEP THE AIR|.*air he breathes as pure|.*air.*as pure as the external | 1
+nightingale | Noise? | Why is noise bad? | Unnecessary noise|.*[Uu]nnecessary noise | 1
+nightingale | Cheer up? | Should I tell a sick person to cheer up? | .*(chattering hopes|leave off this practice|attempting to .cheer) | 1
+nightingale | Light? | Do sick people need sunlight? | .*(second only to their need of fresh air) | 1
+nightingale | Visitors? | What annoys sick people most? ; Is fashion bad for nursing? | Compelled by her dress, every woman | 2
+nightingale | A good nurse? | What makes a good nurse? ; Can any woman be a nurse? | It has been said and written scores | 2
+nightingale | Clean hands? | Should nurses wash their hands? | .*wash her hands | 1
+nightingale | Worry? | Is worry bad for you? | Apprehension, uncertainty, waiting | 1
+vangogh | The stars? | Do you like the stars? ; Can we ever reach the stars? | .*(starry sky|stars).*(infinite|life|die|death|reach|paint) | 2
+vangogh | Sunflowers? | Why do you paint sunflowers? | .*sunflowers | 2
+vangogh | Hungry? | What do you eat? ; Do you have any money? | .*(dry bread|loaf|crust|coffee) | 1
+vangogh | Gauguin? | What do you think of Gauguin? | I know that Gauguin is capable | 1
+vangogh | People? | What do you want to paint? | I want to paint humanity | 1
+vangogh | Japan? | Why do you like Japanese art? | For the Japanese pays no heed | 1
+vangogh | Imagination? | Is imagination important? | Imagination is surely a faculty | 1
+vangogh | Going mad? | Are you going mad? ; Is everyone a bit mad? | .*(madman|gone mad|go mad|madness|crazy) | 1
+geronimo | Your family? | What happened to your family? | Silently we stole in one by one | 1
+geronimo | Born where? | Where were you born? | I was born in No-doyohn | 1
+geronimo | Bullets? | Were you ever shot? ; Did you fear bullets? | .*(no bullet|I am not afraid of|bullet has|wounded.*(times|right|left)) | 2
+geronimo | Home? | Do you want to go home? | .*(my land, my home|It is my land) | 2
+geronimo | Surrender? | Why did you surrender? ; Do you trust the soldiers? | .*(quit the war ?path|I will quit) | 1
+geronimo | Prison? | Did the Apaches have prisons? | The Apaches had no prisons | 2
+geronimo | Prayer? | How do you pray? | We never prayed against any person | 2
+geronimo | The Fair? | What was the World's Fair like? ; Did you ride a Ferris wheel? | Finally they told me to look out | 1
+geronimo | After death? | Is there a life after death? | .*(future life|life to come|after death).* | 2
+keller | The water? | What was the first word you understood? ; How did you learn to talk? | .*(living word awakened|mystery of language) | 2
+keller | Before words? | What was it like before you could speak? | I lived in a world that was a no-world | 2
+keller | What is love? | What is love? | .*(cannot touch love|touch love) | 1
+keller | Hands? | Can you tell people by their hands? | .*(hands of (those|some)|[Tt]he touch of some hands) | 2
+keller | Dreams? | Do you dream? ; What do you see in dreams? | .*[Ii]n my dreams | 2
+keller | Mark Twain? | What was Mark Twain like? | .*I love Mark Twain | 2
+keller | College? | Is college hard? ; Is university worth it? | .*(college is not the universal Athens|One goes to college) | 1
+keller | Colours? | Do you know what colours are? | .*(understand how scarlet|colou?r).*(differ|smell|imagine|means) | 1
+curie | The glow? | What was it like seeing radium glow? | The glowing tubes looked like | 1
+curie | A patent? | Did you patent radium? ; Did you get rich? | We took out no patent | 2
+curie | Cold room? | Were you poor as a student? | The room I lived in was in a garret | 2
+curie | Your lab? | What was your lab like? | .*(miserable old shed|abandoned shed|old shed) | 1
+curie | Happy? | What was the happiest time of your life? | .*(best and happiest years) | 1
+curie | Pierre? | What happened when Pierre died? | .*(1906|crushed|ceased to be among) | 2
+curie | War? | What did you do in the war? | .*(radiologic car|radiological cars?|automobile) | 1
+curie | How much? | How hard was it to get radium? | .*(decigram|one-tenth|tenth of a gram|kilograms?) | 1
+tesla | Eyesight? | Was there a cat in your story? ; What did the eye doctor say? | "Well," said he, "I have seen a cat | 1
+tesla | The motor? | How did you invent the motor? | .*(flash of lightning|drew with a stick) | 2
+tesla | Edison? | What do you think of Edison? ; Did Edison guess your weight? | Edison felt me all over | 2
+tesla | Gamble? | Did you gamble? | .*(gambl|playing for).* | 2
+tesla | Odd habits? | Do you have strange habits? | .*(aversion against the earrings|divisible by three) | 1
+tesla | End war? | Can we end war? ; How do we stop wars? | War can not be avoided until | 2
+tesla | Pocket phone? | Will we have phones in our pockets? ; Did you predict the internet? | .*(not bigger than a watch|no bigger than a watch|inexpensive instrument) | 1
+tesla | Robots? | Will there be robots? ; Can machines think? | .*(automaton|automata).*(mind|think|own|intelligen) | 1
+tesla | In your head? | How do you invent things? ; Do you draw your ideas? | .*(do not rush into actual work|run it in my thought|picture it as real) | 2
+vivekananda | Your first words? | What did you say to America first? | Sisters and Brothers of America | 1
+vivekananda | Every religion? | Is every religion true? | .*accept all religions as true | 1
+vivekananda | A frog? | What is the frog in the well? | .*(A frog lived in a well) | 3
+vivekananda | Sinner? | Am I a sinner? | .*(sin to call a man so|Ye divinities on earth) | 2
+vivekananda | Give India? | What do poor people need? ; Should we send missionaries to India? | .*(crying evil in the East|they ask us for bread|insult to a starving people) | 1
+vivekananda | Fanatics? | Are you against religious hatred? | .*(Sectarianism, bigotry) | 2
+tagore | Nationalism? | What do you think of nationalism? | .*(Nationalism is a great menace|idea of the Nation is one of the most powerful) | 1
+tagore | The river? | What is the river like? | .*(river).*(like|love|flow) | 1
+tagore | Turning 27? | How does it feel to get older? ; Are you afraid of growing old? | .*twenty-seven--is that a trifling | 2
+tagore | Schoolmasters? | Do you like teachers? ; Did you like school? | At last I ventured on a question about the crops | 1
+tagore | Machines? | What is the West doing wrong? ; What do you think of machines? | .*(machine).*(man|human|soul|life) | 1
+tagore | A quiet day? | Do you like being alone? | .*(solitude|alone).*(love|joy|mind|heart) | 1
+gandhi | Guilty? | Why did you plead guilty? ; What did you tell the judge? | .*(highest penalty|invite and submit) | 1
+gandhi | The train? | What happened on the train in South Africa? | .*(van compartment).* | 2
+gandhi | Goat meat? | Did you ever eat meat? | .*(goat.s meat was as tough|live goat were bleating) | 2
+gandhi | Machines? | Are you against machines? | .*Machinery (has begun|is the chief symbol) | 2
+gandhi | Revenge? | Is violence ever right? ; What if a robber comes? | .*wanting to take revenge upon the robber | 1
+gandhi | Did you steal? | Did you ever steal? | .*(stole|theft).*(gold|brother|armlet) | 1
+gandhi | Shy? | Were you a shy boy? | .*very shy | 1
+gandhi | English in India? | How did the English take India? | .*(English have not taken India|have not taken India) | 2
+gandhi | Spin? | Why do you spin cotton? | .*(spinning.wheel).*(hope|poor|salvation|symbol|only) | 1
+scott | The Pole? | What happened when you reached the South Pole? | .*(this is an awful place|awful place) | 1
+scott | Beaten? | Did someone beat you to the Pole? | .*(Norwegians have forestalled|forestalled us) | 2
+scott | Oates? | What happened to Oates? | .*just going outside | 3
+scott | Last words? | What were your last words? | .*(look after our people)|.*It seems a pity | 1
+scott | Any regrets? | Do you regret going? ; Why did you fail? | .*do not regret this journey | 1
+scott | Penguins? | Did you see penguins? | .*penguins.*(comic|funny|curi|amus|squawk|dive|leap) | 1
+scott | Cold? | How cold is it? | .*(-4\d|minus forty|-40) | 1
+scott | Christmas? | What do you do at midwinter? ; Did you have a party? | .*(Christmas tree|plum.pudding|feast) | 1
+scott | Ponies? | Do you like the ponies? | .*(pon(y|ies)).*(poor|love|pity|affection|sad) | 1

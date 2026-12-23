@@ -1,0 +1,12 @@
+[
+ {"who":"darwin","q":"It is not the strongest of the species that survives, but the one most responsive to change.","check":"most responsive to change|strongest of the species","near":"I fully agree with all that you say on the advantages of H. Spencer","line":"His real words on it are about a phrase he borrowed."},
+ {"who":"pepys","q":"And in the evening Sir W. Pen and I did dig another, and put our wine in it; and I my Parmazan cheese, as well as my wine and some other things.","real":1,"line":"London was on fire. He saved the cheese."},
+ {"who":"marcus","q":"Everything we hear is an opinion, not a fact. Everything we see is a perspective, not the truth.","check":"opinion, not a fact|perspective","near":"Remember that all is opinion","line":"The real one is five words long."},
+ {"who":"darwin","q":"But I am very poorly to-day, and very stupid, and hate everybody and everything.","real":1,"line":"Two years after the Origin of Species."},
+ {"who":"gandhi","q":"Be the change you wish to see in the world.","check":"[Bb]e the change|wish to see in the world","near":"All reforms owe their origin","line":"His own words on change are about minorities."},
+ {"who":"lincoln","q":"If slavery is not wrong, nothing is wrong.","real":1,"line":"A letter, a year before he died."},
+ {"who":"franklin","q":"Beer is proof that God loves us and wants us to be happy.","check":"[Bb]eer is|loves us and wants","near":"I drank only water; the other workmen","line":"He drank water."},
+ {"who":"ashoka","q":"All men are my children.","real":1,"line":"Cut in rock, about 2,280 years ago."},
+ {"who":"galileo","q":"And yet it moves.","check":"yet it (does )?move","near":"Therefore, desiring to remove from the minds","line":"What the court wrote down is this."},
+ {"who":"joan","q":"Do you think God has not wherewithal to clothe him?","real":1,"line":"The judge had asked if the angel was naked."}
+]

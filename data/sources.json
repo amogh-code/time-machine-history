@@ -1,0 +1,499 @@
+{
+ "wp-Major_Rock_Edicts": {
+  "t": "Major Rock Edicts, translated by E. Hultzsch (1925)",
+  "u": "https://en.wikipedia.org/wiki/Major_Rock_Edicts",
+  "h": [
+   "Spoken as orders, in Prakrit",
+   "Cut in rock by his scribes",
+   "Put into English by E. Hultzsch, 1925"
+  ]
+ },
+ "wp-Major_Pillar_Edicts": {
+  "t": "Major Pillar Edicts, translated by E. Hultzsch (1925)",
+  "u": "https://en.wikipedia.org/wiki/Major_Pillar_Edicts",
+  "h": [
+   "Spoken as orders, in Prakrit",
+   "Cut in stone pillars by his scribes",
+   "Put into English by E. Hultzsch, 1925"
+  ]
+ },
+ "pg1656": {
+  "t": "Plato, Apology, translated by Benjamin Jowett",
+  "h": [
+   "Said at his trial, in Greek",
+   "Written down later by Plato, who was there",
+   "Copied by hand for centuries",
+   "Put into English by Benjamin Jowett"
+  ]
+ },
+ "pg1657": {
+  "t": "Plato, Crito, translated by Benjamin Jowett",
+  "h": [
+   "Said in prison, if it was said",
+   "Written down later by Plato",
+   "Copied by hand for centuries",
+   "Put into English by Benjamin Jowett"
+  ]
+ },
+ "pg1658": {
+  "t": "Plato, Phaedo, translated by Benjamin Jowett",
+  "h": [
+   "Said on his last day",
+   "Told to others by those in the room",
+   "Written down later by Plato, who was not",
+   "Copied by hand for centuries",
+   "Put into English by Benjamin Jowett"
+  ]
+ },
+ "pg1642": {
+  "t": "Plato, Euthyphro, translated by Benjamin Jowett",
+  "h": [
+   "Said in the street, if it was said",
+   "Written down later by Plato",
+   "Copied by hand for centuries",
+   "Put into English by Benjamin Jowett"
+  ]
+ },
+ "pg1643": {
+  "t": "Plato, Meno, translated by Benjamin Jowett",
+  "h": [
+   "Said in Athens, if it was said",
+   "Written down later by Plato",
+   "Copied by hand for centuries",
+   "Put into English by Benjamin Jowett"
+  ]
+ },
+ "pg21200": {
+  "t": "The Letters of Cicero, translated by E. S. Shuckburgh",
+  "h": [
+   "Written or dictated in Latin",
+   "Copied by hand for centuries",
+   "Put into English by E. S. Shuckburgh"
+  ]
+ },
+ "pg50692": {
+  "t": "Cicero, Letters to Atticus, vol. 2, translated by E. O. Winstedt",
+  "h": [
+   "Written or dictated in Latin",
+   "Copied by hand for centuries",
+   "Put into English by E. O. Winstedt"
+  ]
+ },
+ "pg51403": {
+  "t": "Cicero, Letters to Atticus, vol. 3, translated by E. O. Winstedt",
+  "h": [
+   "Written or dictated in Latin",
+   "Copied by hand for centuries",
+   "Put into English by E. O. Winstedt"
+  ]
+ },
+ "pg15877": {
+  "t": "Thoughts of Marcus Aurelius, translated by George Long",
+  "h": [
+   "Written to himself, in Greek",
+   "Copied by hand for centuries",
+   "Put into English by George Long"
+  ]
+ },
+ "pg47151": {
+  "t": "Diaries of Court Ladies of Old Japan, translated by Omori and Doi (1920)",
+  "h": [
+   "Her own diary, in Japanese",
+   "Copied by hand for centuries",
+   "Put into English by A. S. Omori and K. Doi, 1920"
+  ]
+ },
+ "pg57389": {
+  "t": "Jeanne d'Arc, edited by T. Douglas Murray (1902)",
+  "h": [
+   "Said in court, in French",
+   "Written down by clerks as she spoke",
+   "Put into Latin for the record",
+   "Put into English, 1902"
+  ]
+ },
+ "pg5000": {
+  "t": "The Notebooks of Leonardo da Vinci, edited by J. P. Richter",
+  "h": [
+   "His own notebook, in mirror writing",
+   "Read and sorted by J. P. Richter",
+   "Put into English for Richter's edition"
+  ]
+ },
+ "pg18571": {
+  "t": "The Northmen, Columbus and Cabot, edited by Olson and Bourne (1906)",
+  "h": [
+   "His own papers, in Spanish",
+   "Copied and shortened by others",
+   "Put into English for the 1906 edition"
+  ]
+ },
+ "pg44608": {
+  "t": "The Babur-nama in English, translated by A. S. Beveridge",
+  "h": [
+   "His own memoir, in Turki",
+   "Copied by hand",
+   "Put into English by A. S. Beveridge"
+  ]
+ },
+ "pg46036": {
+  "t": "The Sidereal Messenger, translated by E. S. Carlos (1880)",
+  "h": [
+   "His own book, in Latin, 1610",
+   "Put into English by E. S. Carlos, 1880"
+  ]
+ },
+ "pg60215": {
+  "t": "Galileo Galilei and the Roman Curia, by Karl von Gebler",
+  "h": [
+   "Letters and court records, in Italian and Latin",
+   "Collected and put into German by Karl von Gebler",
+   "Put into English by Mrs. George Sturge, 1879"
+  ]
+ },
+ "pepys": {
+  "t": "The Diary of Samuel Pepys, edited by H. B. Wheatley",
+  "h": [
+   "His own diary, in shorthand",
+   "Turned into longhand in the 1800s",
+   "Printed by H. B. Wheatley, who cut the rudest lines"
+  ],
+  "u": "https://www.gutenberg.org/ebooks/4200"
+ },
+ "pg148": {
+  "t": "The Autobiography of Benjamin Franklin, edited by C. W. Eliot",
+  "h": [
+   "His own handwriting",
+   "Printed after his death"
+  ]
+ },
+ "pg15399": {
+  "t": "The Interesting Narrative of the Life of Olaudah Equiano (1789)",
+  "h": [
+   "Written and published by himself, 1789"
+  ]
+ },
+ "se-vindication": {
+  "t": "A Vindication of the Rights of Woman (1792)",
+  "u": "https://standardebooks.org/ebooks/mary-wollstonecraft/a-vindication-of-the-rights-of-woman",
+  "h": [
+   "Written and published by herself, 1792"
+  ]
+ },
+ "pg34413": {
+  "t": "The Love Letters of Mary Wollstonecraft to Gilbert Imlay",
+  "h": [
+   "Her own letters",
+   "Printed by her widower, William Godwin, 1798"
+  ]
+ },
+ "pg3529": {
+  "t": "Letters Written in Sweden, Norway and Denmark (1796)",
+  "h": [
+   "Her own letters",
+   "Published by herself, 1796"
+  ]
+ },
+ "pg62757": {
+  "t": "A Vindication of the Rights of Men (1790)",
+  "h": [
+   "Written and published by herself, 1790"
+  ]
+ },
+ "pg67466": {
+  "t": "Thoughts on the Education of Daughters (1787)",
+  "h": [
+   "Written and published by herself, 1787"
+  ]
+ },
+ "pg37499": {
+  "t": "Napoleon's Letters to Josephine, translated by H. F. Hall (1901)",
+  "h": [
+   "Written or dictated in French",
+   "Collected and printed later",
+   "Put into English by H. F. Hall, 1901"
+  ]
+ },
+ "pg13065": {
+  "t": "Beethoven's Letters, vol. 1, translated by Lady Wallace",
+  "h": [
+   "His own letters, in German",
+   "Collected by Ludwig Nohl",
+   "Put into English by Lady Wallace, 1866"
+  ]
+ },
+ "pg13272": {
+  "t": "Beethoven's Letters, vol. 2, translated by Lady Wallace",
+  "h": [
+   "His own letters, in German",
+   "Collected by Ludwig Nohl",
+   "Put into English by Lady Wallace, 1866"
+  ]
+ },
+ "pg23031": {
+  "t": "Wonderful Adventures of Mrs. Seacole in Many Lands (1857)",
+  "h": [
+   "Told or written by herself",
+   "Edited by W. J. S., 1857"
+  ]
+ },
+ "pg2010": {
+  "t": "The Autobiography of Charles Darwin",
+  "h": [
+   "Written for his family, 1876",
+   "Printed after his death by his son"
+  ]
+ },
+ "pg2087": {
+  "t": "The Life and Letters of Charles Darwin, vol. 1",
+  "h": [
+   "His own letters",
+   "Chosen and printed by his son Francis, 1887"
+  ]
+ },
+ "pg2088": {
+  "t": "The Life and Letters of Charles Darwin, vol. 2",
+  "h": [
+   "His own letters",
+   "Chosen and printed by his son Francis, 1887"
+  ]
+ },
+ "pg2739": {
+  "t": "More Letters of Charles Darwin, vol. 1",
+  "h": [
+   "His own letters",
+   "Chosen by Francis Darwin and A. C. Seward, 1903"
+  ]
+ },
+ "pg2740": {
+  "t": "More Letters of Charles Darwin, vol. 2",
+  "h": [
+   "His own letters",
+   "Chosen by Francis Darwin and A. C. Seward, 1903"
+  ]
+ },
+ "pg944": {
+  "t": "The Voyage of the Beagle (1845 edition)",
+  "h": [
+   "Written and published by himself, 1845"
+  ]
+ },
+ "pg1228": {
+  "t": "On the Origin of Species (1859)",
+  "h": [
+   "Written and published by himself, 1859"
+  ]
+ },
+ "pg2300": {
+  "t": "The Descent of Man (1874 edition)",
+  "h": [
+   "Written and published by himself"
+  ]
+ },
+ "lincoln": {
+  "t": "The Papers and Writings of Abraham Lincoln",
+  "h": [
+   "Written or spoken by him",
+   "Collected and printed later, 1905 to 1906"
+  ],
+  "u": "https://www.gutenberg.org/ebooks/2653"
+ },
+ "pg23": {
+  "t": "Narrative of the Life of Frederick Douglass (1845)",
+  "h": [
+   "Written and published by himself, 1845"
+  ]
+ },
+ "pg202": {
+  "t": "My Bondage and My Freedom (1855)",
+  "h": [
+   "Written and published by himself, 1855"
+  ]
+ },
+ "pg99": {
+  "t": "Collected Articles of Frederick Douglass",
+  "h": [
+   "Written and published by himself"
+  ]
+ },
+ "pg67919": {
+  "t": "Three Addresses (1886)",
+  "h": [
+   "His own speech, printed in 1886"
+  ]
+ },
+ "pg59116": {
+  "t": "Why is the Negro Lynched? (1895)",
+  "h": [
+   "His own pamphlet"
+  ]
+ },
+ "pg31839": {
+  "t": "John Brown: An Address (1881)",
+  "h": [
+   "His own speech, printed in 1881"
+  ]
+ },
+ "pg17366": {
+  "t": "Notes on Nursing (1860)",
+  "h": [
+   "Written and published by herself"
+  ]
+ },
+ "pg49732": {
+  "t": "Florence Nightingale to Her Nurses (1914)",
+  "h": [
+   "Her own letters to be read aloud",
+   "Chosen and printed in 1914"
+  ]
+ },
+ "pg31318": {
+  "t": "Geronimo's Story of His Life, taken down by S. M. Barrett (1906)",
+  "h": [
+   "Told aloud in Apache",
+   "Put into English by Asa Daklugie as he spoke",
+   "Written down by S. M. Barrett",
+   "Read by the War Department before printing"
+  ]
+ },
+ "pg40393": {
+  "t": "The Letters of a Post-Impressionist, translated by A. M. Ludovici (1912)",
+  "h": [
+   "His own letters, in French and Dutch",
+   "Put into German",
+   "Put into English from the German, 1912"
+  ]
+ },
+ "ws-My_Inventions": {
+  "t": "My Inventions, Electrical Experimenter (1919)",
+  "u": "https://en.wikisource.org/wiki/My_Inventions",
+  "h": [
+   "Written by himself for a magazine, 1919"
+  ]
+ },
+ "ws-The_Problem_of_Increasing_Human_Energy": {
+  "t": "The Problem of Increasing Human Energy, Century Magazine (1900)",
+  "u": "https://en.wikisource.org/wiki/The_Problem_of_Increasing_Human_Energy",
+  "h": [
+   "Written by himself for a magazine, 1900"
+  ]
+ },
+ "pg13476": {
+  "t": "Experiments with Alternate Currents (1892)",
+  "h": [
+   "His own lecture",
+   "Printed the same year"
+  ]
+ },
+ "pg7951": {
+  "t": "Glimpses of Bengal (1921)",
+  "h": [
+   "His own letters, in Bengali",
+   "Chosen by himself years later",
+   "Put into English, 1921"
+  ]
+ },
+ "pg22217": {
+  "t": "My Reminiscences (1917)",
+  "h": [
+   "Written by himself, in Bengali",
+   "Put into English, 1917"
+  ]
+ },
+ "pg40766": {
+  "t": "Nationalism (1917)",
+  "h": [
+   "His own lectures, in English",
+   "Published by himself, 1917"
+  ]
+ },
+ "pg23136": {
+  "t": "Creative Unity (1922)",
+  "h": [
+   "Written and published by himself, 1922"
+  ]
+ },
+ "vivekananda": {
+  "t": "The Complete Works of Swami Vivekananda",
+  "h": [
+   "Said aloud or written in a letter",
+   "Taken down or collected by followers",
+   "Printed in his Complete Works"
+  ],
+  "u": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda"
+ },
+ "pg69617": {
+  "t": "Pierre Curie, with autobiographical notes (1923)",
+  "h": [
+   "Written by herself, 1923"
+  ]
+ },
+ "pg61622": {
+  "t": "The Discovery of Radium (1921)",
+  "h": [
+   "Her own speech, printed in 1921"
+  ]
+ },
+ "pg11579": {
+  "t": "Scott's Last Expedition, vol. 1 (1913)",
+  "h": [
+   "His own journal, found beside him",
+   "Prepared for print by Leonard Huxley, 1913"
+  ]
+ },
+ "pg40461": {
+  "t": "Indian Home Rule, or Hind Swaraj (1909)",
+  "h": [
+   "Written by himself in Gujarati, 1909",
+   "Put into English by himself, 1910"
+  ]
+ },
+ "se-gandhi": {
+  "t": "The Story of My Experiments with Truth, translated by Mahadev Desai",
+  "u": "https://standardebooks.org/ebooks/mohandas-k-gandhi/the-story-of-my-experiments-with-truth/mahadev-desai",
+  "h": [
+   "Written by himself in Gujarati",
+   "Put into English by Mahadev Desai"
+  ]
+ },
+ "pg24461": {
+  "t": "Third Class in Indian Railways (1917)",
+  "h": [
+   "Written and published by himself"
+  ]
+ },
+ "pg10366": {
+  "t": "Freedom's Battle (1922)",
+  "h": [
+   "His own articles and court statement",
+   "Collected and printed in 1922"
+  ]
+ },
+ "pg41954": {
+  "t": "The Wheel of Fortune (1922)",
+  "h": [
+   "His own articles",
+   "Collected and printed in 1922"
+  ]
+ },
+ "pg40373": {
+  "t": "A Guide to Health (1921)",
+  "h": [
+   "Written by himself in Gujarati",
+   "Put into Hindi",
+   "Put into English by A. Rama Iyer, 1921"
+  ]
+ },
+ "pg2397": {
+  "t": "The Story of My Life (1903)",
+  "h": [
+   "Written by herself, 1903"
+  ]
+ },
+ "pg27683": {
+  "t": "The World I Live In (1908)",
+  "h": [
+   "Written by herself, 1908"
+  ]
+ }
+}
