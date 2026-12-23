@@ -1,6 +1,7 @@
 // A portrait made of wires. Every wire is a real string: pluck it and it swings, and a voice on the line makes it hum.
 export const LINES = 104, COLS = 168; let bits: Uint8Array | null = null;
-export async function loadFaces(url: string) { bits = new Uint8Array(await (await fetch(url)).arrayBuffer()); }
+export async function loadFaces(url: string) { const r = await fetch(url); if (!r.ok) throw new Error(url); bits = new Uint8Array(await r.arrayBuffer()); }
+export const giveFaces = (b: Uint8Array) => { bits = b; };
 export const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
 export class Wires {

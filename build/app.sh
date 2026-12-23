@@ -1,2 +1,5 @@
 #!/bin/sh
-npx esbuild src/app/main.ts --bundle --format=esm --target=es2022 --minify --outfile=public/app.js && npx esbuild src/app/worker.ts --bundle --format=esm --target=es2022 --minify --outfile=public/worker.js
+set -e
+node build/startfaces.ts
+npx esbuild src/app/main.ts src/app/worker.ts src/app/start.ts src/app/how.ts --bundle --format=esm --target=es2022 --minify --outdir=public --log-level=warning
+rm -f public/app.js; mv public/main.js public/app.js

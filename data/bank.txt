@@ -205,13 +205,13 @@ curie | Happy? | What was the happiest time of your life? | .*(best and happiest
 curie | Pierre? | What happened when Pierre died? | .*(1906|crushed|ceased to be among) | 2
 curie | War? | What did you do in the war? | .*(radiologic car|radiological cars?|automobile) | 1
 curie | How much? | How hard was it to get radium? | .*(decigram|one-tenth|tenth of a gram|kilograms?) | 1
+tesla | Pocket phone? | Will we have phones in our pockets? ; Did you predict the internet? | .*(not bigger than a watch|no bigger than a watch|inexpensive instrument) | 1
 tesla | Eyesight? | Was there a cat in your story? ; What did the eye doctor say? | "Well," said he, "I have seen a cat | 1
 tesla | The motor? | How did you invent the motor? | .*(flash of lightning|drew with a stick) | 2
 tesla | Edison? | What do you think of Edison? ; Did Edison guess your weight? | Edison felt me all over | 2
 tesla | Gamble? | Did you gamble? | .*(gambl|playing for).* | 2
 tesla | Odd habits? | Do you have strange habits? | .*(aversion against the earrings|divisible by three) | 1
 tesla | End war? | Can we end war? ; How do we stop wars? | War can not be avoided until | 2
-tesla | Pocket phone? | Will we have phones in our pockets? ; Did you predict the internet? | .*(not bigger than a watch|no bigger than a watch|inexpensive instrument) | 1
 tesla | Robots? | Will there be robots? ; Can machines think? | .*(automaton|automata).*(mind|think|own|intelligen) | 1
 tesla | In your head? | How do you invent things? ; Do you draw your ideas? | .*(do not rush into actual work|run it in my thought|picture it as real) | 2
 vivekananda | Your first words? | What did you say to America first? | Sisters and Brothers of America | 1

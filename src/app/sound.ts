@@ -1,8 +1,8 @@
 // All sound is made here, from noise and sine waves. There are no recordings and no voices.
-let ac: AudioContext | null = null, out: GainNode | null = null, on = true;
+let ac: AudioContext | null = null, out: GainNode | null = null, on = localStorage.getItem('tmh-sound') === '1'; // off until someone turns it on
 const ctx = () => { if (!on) return null; if (!ac) { ac = new AudioContext(); out = ac.createGain(); out.gain.value = .5; out.connect(ac.destination); } if (ac.state === 'suspended') ac.resume(); return ac; };
 export const sound = {
-  get on() { return on; }, set on(v: boolean) { on = v; if (!v) ac?.suspend(); else ctx(); },
+  get on() { return on; }, set on(v: boolean) { on = v; try { localStorage.setItem('tmh-sound', v ? '1' : '0'); } catch {} if (!v) ac?.suspend(); else ctx(); },
   click(hard = 1) { const c = ctx(); if (!c) return; const b = c.createBuffer(1, 1400, c.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / (90 + 160 * hard)); const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(); s.buffer = b; f.type = 'bandpass'; f.frequency.value = 1500 + 900 * (1 - hard); f.Q.value = .8; g.gain.value = .5 * hard + .08; s.connect(f).connect(g).connect(out!); s.start(); },
   ring() { const c = ctx(); if (!c) return; for (const k of [0, .34]) for (const f of [400, 450]) { const o = c.createOscillator(), g = c.createGain(), t = c.currentTime + k; o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.05, t + .02); g.gain.setValueAtTime(.05, t + .2); g.gain.linearRampToValueAtTime(0, t + .24); o.connect(g).connect(out!); o.start(t); o.stop(t + .3); } },
   pluck(f: number, v = .1) { const c = ctx(); if (!c) return; const o = c.createOscillator(), o2 = c.createOscillator(), g = c.createGain(), t = c.currentTime; o.type = 'triangle'; o.frequency.value = f; o2.frequency.value = f * 2.01; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.0001, t + .7); o.connect(g); o2.connect(g); g.connect(out!); o.start(); o2.start(); o.stop(t + .75); o2.stop(t + .75); },
