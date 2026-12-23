@@ -176,7 +176,7 @@ def anthony():
 WS = None
 def ws(rx):
     global WS
-    WS = WS or json.load(open(os.environ.get('TMH_RAW', '/home/user/scratch') + '/ws_pages.json')); return [(t, x) for t, x in WS if re.search(rx, t)]
+    WS = WS or json.load(open(os.environ.get('TMH_RAW', 'raw') + '/ws_pages.json')); return [(t, x) for t, x in WS if re.search(rx, t)]
 def tesla():
     o = Out('tesla'); x = ws('^My Inventions$')[0][1]; S = re.split(r'\n\s*(?=(?:I|II|III|IV|V|VI)\. (?:My|The) )', x); S = [s for s in S if len(s) > 2000]; print([s[:50] for s in S])
     for n, s in enumerate(S): h, *r = s.split('\n'); o.add(f'i{n+1}', 'memoir', 'My Inventions: ' + re.sub(r'^[IV]+\. ', '', h), date(1919), r, 'ws-My_Inventions', ev='A', aud='public')

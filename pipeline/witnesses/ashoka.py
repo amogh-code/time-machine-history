@@ -1,7 +1,7 @@
 """Ashoka's edicts, E. Hultzsch's 1925 translation, from the text of the two English Wikipedia articles."""
 import sys, os, re; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from common import *
-RAW = os.environ.get('TMH_RAW', '/home/user/scratch') + '/wp/'
+RAW = os.environ.get('TMH_RAW', 'raw') + '/wp/'
 o = Out('ashoka')
 def wiki(t):
     t = re.sub(r'<ref[^>]*/>|<ref.*?</ref>', '', t, flags=re.S); t = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', t); t = re.sub(r"'{2,}|<[^>]+>", '', t)

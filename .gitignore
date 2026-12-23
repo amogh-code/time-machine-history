@@ -3,3 +3,4 @@ work
 dist
 pipeline/**/__pycache__
 __pycache__
+raw

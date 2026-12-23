@@ -1,6 +1,6 @@
 """Load a Project Gutenberg text and undo whatever line wrapping it arrived with."""
 import os, re
-HERE = os.environ.get('TMH_RAW', '/home/user/scratch')
+HERE = os.environ.get('TMH_RAW', 'raw')
 TERM = '.!?:;"”’)]*_—-'
 
 def raw(pgid):
