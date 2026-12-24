@@ -5,22 +5,22 @@
 <script>if(location.search||location.hash)location.replace('play.html'+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Time Machine History</title>
-<meta name="description" content="Call 30 people from history. They answer only in words they really left behind.">
+<meta name="description" content="Ask 30 people from history anything, and get only words they really left behind.">
 <meta name="author" content="Amogh Sai Krishnan"><meta name="theme-color" content="#CDBDF2">
-<meta property="og:title" content="Time Machine History"><meta property="og:description" content="Call 30 people from history. They answer only in words they really left behind."><meta property="og:image" content="https://amogh-code.github.io/time-machine-history/pictures/board.jpg"><meta property="og:url" content="https://amogh-code.github.io/time-machine-history/"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Time Machine History"><meta property="og:description" content="Ask 30 people from history anything, and get only words they really left behind."><meta property="og:image" content="https://amogh-code.github.io/time-machine-history/pictures/board.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/BricolageBig.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/BricolageText.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="start.css">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
+<body class="home">
+<nav class="wire" aria-label="Pages"><a href="./" aria-current="page">Home</a><a href="product.html">Product</a><a href="about.html">About</a><a href="made.html">How it’s made</a></nav>
 <header class="first">
   <div class="text">
     <h1>Time Machine History</h1>
-    <p class="line">Call 30 people from history. They answer only in words they really left behind.</p>
-    <p class="take"><b>Our take</b> Chatbots can make up answers for the dead. We’d rather give you a true silence.</p>
-    <p class="get"><b>You leave with</b> the habit of asking “who wrote that down?”</p>
-    <p class="in"><a class="go" href="play.html" data-touch>Start<kbd>Enter</kbd></a><a class="skip" href="play.html">Skip</a></p>
+    <p class="line">Ask 30 people from history anything, and get only words they really left behind.</p>
+    <p class="in"><a class="go" href="play.html" data-touch>Start<kbd>Enter</kbd></a><a class="back" href="play.html" hidden></a></p>
+    <ul class="facts"><li>A few minutes</li><li>Phone or laptop</li><li>No sign-up</li></ul>
   </div>
   <div class="three" tabindex="0" role="group" aria-label="What you will do, in three pictures">
     <figure class="p1"><div class="art"><canvas class="big" aria-hidden="true"></canvas><canvas class="cord" aria-hidden="true"></canvas></div><figcaption>Plug into a face</figcaption></figure>
@@ -30,23 +30,20 @@
   <div class="dots" aria-hidden="true"><i class="at"></i><i></i><i></i></div>
 </header>
 <main>
-<section class="guess">
+<section class="guess blue"><canvas class="joan" aria-hidden="true"></canvas>
   <h2>How many of Joan of Arc’s words here did she write herself?</h2>
   <div class="picks"><button type="button" data-touch>All</button><button type="button" data-touch>Half</button><button type="button" data-right="1" data-touch>None</button></div>
   <p class="why" aria-live="polite" hidden>None. Clerks wrote down what she said, and others translated it.</p>
   <ol class="hands" hidden><li style="--i:0"><i>1</i>Said in court, in French</li><li style="--i:1"><i>2</i>Written down by clerks</li><li style="--i:2"><i>3</i>Put into Latin</li><li style="--i:3"><i>4</i>Put into English, 1902</li></ol>
 </section>
-<section class="know">
-  <h2>Good to know</h2>
-  <ul>
-    <li><svg viewBox="0 0 60 40" aria-hidden="true"><path d="M4 20H56" class="c"/><circle cx="20" cy="20" r="9"/><circle cx="42" cy="20" r="9"/></svg><p>Every answer has a date and a source.</p></li>
-    <li><svg viewBox="0 0 60 40" aria-hidden="true"><path d="M4 8H56M4 16H56M4 24H56M4 32H56" class="w"/></svg><p>Flat wires mean no words were found.</p></li>
-    <li><svg viewBox="0 0 60 40" aria-hidden="true"><path d="M30 4L52 36H8z" class="t"/><path d="M30 15v10M30 30v.2" class="w"/></svg><p>It can pick the wrong passage. Tap to read around it.</p></li>
-  </ul>
-</section>
-<section class="end"><a class="go" href="play.html" data-touch>Start</a><a class="more" href="how.html">How it works</a></section>
+<nav class="doors" aria-label="More about it">
+  <a href="product.html" class="lamp"><img src="shots/hands-l.webp" width="1440" height="900" alt="" loading="lazy"><span>Product</span></a>
+  <a href="about.html" class="dark"><canvas class="flat" aria-hidden="true"></canvas><span>About</span></a>
+  <a href="made.html" class="white"><canvas class="cloud" aria-hidden="true"></canvas><span>How it’s made</span></a>
+</nav>
+<section class="end"><h2>Who will you ring first?</h2><a class="go" href="play.html" data-touch>Start</a></section>
 </main>
-<div class="thumb"><a class="go" href="play.html" data-touch>Start</a></div>
+<div class="start"><a class="go" href="play.html" data-touch>Start</a></div>
 <script src="start.js" type="module"></script>
 <script src="https://amogh-code.github.io/signature.js" defer></script>
 </body>

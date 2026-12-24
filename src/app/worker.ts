@@ -1,5 +1,5 @@
 // The searching happens here, off the page's main thread. Nothing you type leaves your computer.
-import { WordPiece, Finder, Reader } from '../core/model.ts'; import { Index, rank, sure, point, stamp, SAME } from '../core/engine.ts'; import { words } from '../core/text.ts';
+import { WordPiece, Finder, Reader } from '../core/model.ts'; import { Index, candidates, parse, rank, sure, point, stamp, SAME } from '../core/engine.ts'; import { words } from '../core/text.ts';
 let have = 0, want = 0, told = 0;
 /** Fetch with a running count, so the page can show how much is still to come. */
 const buf = async (u: string, size = 0) => {
@@ -16,8 +16,9 @@ onmessage = async (e: MessageEvent) => { const m = e.data; try {
   if (m.t === 'ask') {
     const [k, ix] = await Promise.all([load(), pack(m.id)]), until = m.until === null ? Infinity : stamp({ y: m.until + 1 }) - 1;
     const v = k.finder.embed(m.q, true), D = v.length, [from, qs] = offsets[m.id]; let best = 0, card = -1; qs.forEach((c, n) => { let s = 0; for (let j = 0, o = (from + n) * D; j < D; j++) s += v[j] * k.cards[o + j] * k.scale; if (s > best) { best = s; card = c.i; } });
+    const t0 = performance.now(), near = m.trace ? candidates(ix, parse(m.q), k.finder, until, 24).C : [], t1 = performance.now();
     const hits = rank(ix, m.q, k, { until, take: m.id === 'pepys' || m.id === 'darwin' ? 30 : 24 }), p = sure(hits[0]);
     const cut = (h: any) => { const s = h.p.sents as string[]; let a = point(m.q, h.p, k.reader), n = 1, w = words(s[a]); while (a + n < s.length && w + words(s[a + n]) < 34) w += words(s[a + n++]); while (a > 0 && w < 9) { a--; n++; w += words(s[a]); } return { sents: s, s: a, n, d: ix.pack.docs[h.p.doc], asked: h.p.asked, i: h.i }; };
-    postMessage({ t: 'answer', n: m.n, card: best >= SAME ? card : -1, sure: p, hits: hits.slice(0, 5).map(cut) });
+    postMessage({ t: 'answer', n: m.n, card: best >= SAME ? card : -1, sure: p, hits: hits.slice(0, 5).map(cut), ...(m.trace ? { trace: { all: ix.N, near, search: t1 - t0, read: Math.max(0, performance.now() - t1 - (t1 - t0)) } } : {}) });
   }
 } catch (x: any) { kit = kit && await kit.catch(() => null) ? kit : null; packs.delete(m.id); have = want = 0; postMessage({ t: 'fail', n: m.n, id: m.id, why: String(x?.message || x) }); } };

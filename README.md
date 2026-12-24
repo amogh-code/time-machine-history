@@ -12,7 +12,7 @@ Thirty people from history, on a telephone switchboard. Drag the plug to a face 
 - 245 answers picked by hand. The build fails if one is not word for word in its source.
 - A search engine that runs in the browser: word search, then meaning (`mdbr-leaf-ir`), then a small reader (`ms-marco-TinyBERT-L2-v2`). Both models run in 80 lines of C compiled to WebAssembly (`engine/encoder.c`).
 - Portraits drawn as wires that behave like strings.
-- Three pages: the start page (`index.html`), the switchboard (`play.html`) and [How it works](https://amogh-code.github.io/time-machine-history/how.html), with what was checked and what was not.
+- Four pages around the tool: [Home](https://amogh-code.github.io/time-machine-history/), [Product](https://amogh-code.github.io/time-machine-history/product.html), [About](https://amogh-code.github.io/time-machine-history/about.html) and [How it’s made](https://amogh-code.github.io/time-machine-history/made.html), where the real search runs in front of you.
 - On a phone the plug sits by your thumb and a swipe rings the next person. On a laptop you can type a name, press Enter, pick questions with 1 to 9 and hang up with Escape.
 
 ## How well it works
@@ -39,8 +39,8 @@ npm run build
 npm test
 ```
 
-`node build/bench.ts` prints the scores. `public/` is the finished site.
+`node build/bench.ts` prints the scores, and `node build/facts.ts` saves them for the How it’s made page. With `public/` served on port 8123, `node tools/pictures.mjs` retakes the screenshots, and `node test/pages.mjs` and `node test/toys.mjs` try every page in a real browser. `public/` is the finished site.
 
 ## Licences
 
-Code: MIT. Texts: public domain. Models: Apache-2.0. Fonts: SIL Open Font License. Portrait credits are on the How it works page under "The portraits". The wire version of Cicero is CC BY-SA 4.0, after a photograph by José Luiz Bernardes Ribeiro.
+Code: MIT. Texts: public domain. Models: Apache-2.0. Fonts: SIL Open Font License. Portrait credits are on the How it’s made page under "The portraits". The wire version of Cicero is CC BY-SA 4.0, after a photograph by José Luiz Bernardes Ribeiro.

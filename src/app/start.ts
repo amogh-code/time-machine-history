@@ -1,9 +1,8 @@
 // The start page: three small pictures that really run, one guess, and the way in.
 import { Wires, giveFaces, calm } from './wires.ts'; import { Rope } from './rope.ts'; import faces from './startfaces.json';
-const $ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => r.querySelector(s) as unknown as T, raw = faces.map(f => Uint8Array.from(atob(f), c => c.charCodeAt(0))), one = raw[0].length, all = new Uint8Array(one * raw.length); raw.forEach((r, i) => all.set(r, i * one)); giveFaces(all);
+import { $, loop, sheet, dice } from './ui.ts';
+const raw = faces.map(f => Uint8Array.from(atob(f), c => c.charCodeAt(0))), one = raw[0].length, all = new Uint8Array(one * raw.length); raw.forEach((r, i) => all.set(r, i * one)); giveFaces(all);
 const now = () => performance.now(); let timers: number[] = [];
-/** Run a loop only while its picture is on screen. */
-function loop(el: Element, every: number, go: () => void, end: () => void) { let id = 0; new IntersectionObserver(e => { const on = e[e.length - 1].isIntersecting; if (calm.matches) { end(); return; } if (on && !id) { go(); id = window.setInterval(go, every); } else if (!on && id) { clearInterval(id); id = 0; } }, { threshold: .3 }).observe(el); }
 const after = (f: () => void, ms: number) => { timers.push(window.setTimeout(f, ms)); if (timers.length > 200) timers = timers.slice(-80); };
 
 // 1: the plug flies into a face, and the face comes down the wire
@@ -24,9 +23,14 @@ const after = (f: () => void, ms: number) => { timers.push(window.setTimeout(f, 
   const lay = () => { ws.forEach(w => { w.wires(Math.min(w.cv.offsetHeight, w.cv.offsetWidth * 1.27) / 2.4); w.draw(); }); }; lay(); cvs.forEach(c => c.parentElement!.classList.add('on')); set(1930); new ResizeObserver(lay).observe(box); loop(box, 7600, () => { slide(1440, 3000); after(() => slide(1930, 2300), 4300); }, () => set(1700)); }
 
 // the guess
-document.querySelectorAll<HTMLButtonElement>('.picks button').forEach(b => b.addEventListener('click', () => { const G = b.closest('.guess')!; G.querySelectorAll('button').forEach(x => { x.disabled = true; if (x.dataset.right) x.classList.add('right'); }); b.classList.add('mine'); $('.why', G).hidden = $('.hands', G).hidden = false; }));
+document.querySelectorAll<HTMLButtonElement>('.picks button').forEach(b => b.addEventListener('click', () => { const G = b.closest('.guess')!; G.classList.add('done'); G.querySelectorAll('button').forEach(x => { x.disabled = true; if (x.dataset.right) x.classList.add('right'); }); b.classList.add('mine'); $('.why', G).hidden = $('.hands', G).hidden = false; }));
 
-// the way in
-const last = (() => { try { return localStorage.getItem('tmh-called'); } catch { return null; } })(), skip = $<HTMLAnchorElement>('.skip'); if (last && /^[a-z]+$/.test(last)) { skip.textContent = 'Welcome back, skip'; skip.href = 'play.html'; }
-addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === 'Escape') && !(e.target as HTMLElement).closest('a,button,summary')) location.href = 'play.html'; });
+// the way in: someone who has been before can go back to the person they rang
+{ const read = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } }, id = read('tmh-called'), name = read('tmh-name'), a = $<HTMLAnchorElement>('.back'); if (id && name && /^[a-z]+$/.test(id)) { a.textContent = `Ring ${name} again`; a.href = 'play.html#' + id; a.hidden = false; } }
+addEventListener('keydown', e => { if (e.key === 'Enter' && !(e.target as HTMLElement).closest('a,button,summary')) location.href = 'play.html'; });
 const rail = document.querySelector('.three')!, dots = [...document.querySelectorAll('.dots i')]; rail.addEventListener('scroll', () => { const n = Math.round(rail.scrollLeft / Math.max(1, rail.scrollWidth - rail.clientWidth) * 2); dots.forEach((d, i) => d.classList.toggle('at', i === n)); }, { passive: true });
+
+// the doors to the other pages
+sheet($<HTMLCanvasElement>('.flat'), (g, w, h) => { g.strokeStyle = '#FFE14D'; g.lineWidth = 2; for (let y = 14; y < h; y += 13) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); } });
+sheet($<HTMLCanvasElement>('.cloud'), (g, w, h) => { const r = dice(11), near = [w * .62, h * .5]; for (let i = 0; i < 700; i++) { const x = r() * w, y = r() * h, d = Math.hypot(x - near[0], y - near[1]); g.fillStyle = d < 42 ? '#E0245E' : '#a48fdb'; g.beginPath(); g.arc(x, y, d < 42 ? 6 : 3.2, 0, 7); g.fill(); } });
+{ const cv = $<HTMLCanvasElement>('.joan'), w = new Wires(cv, 70); w.ink = '#fff'; w.face(1); const lay = () => { if (!cv.offsetWidth) return; w.wires(Math.min(cv.offsetHeight, cv.offsetWidth * 1.27) / 6); w.draw(); }; new ResizeObserver(lay).observe(cv); $('.guess').addEventListener('click', e => { if ((e.target as HTMLElement).closest('.picks') && cv.offsetWidth) w.shake(160); }); }
