@@ -1,0 +1,52 @@
+{
+  "title": "Time Machine History",
+  "play": "play.html",
+  "words": "Witness switchboard",
+  "line": "Plug a cord into one of 30 people from the past and ask them anything.",
+  "section": "sound",
+  "wow": 2,
+  "what": [
+    "A telephone exchange to the past. Plug a cord into one of 30 people and ask them anything.",
+    "They answer only in words they really left behind, each with its date and its source. Nothing is ever made up for them.",
+    "It is for anyone who wants to meet Darwin on a bad day, or hear what Joan of Arc told her judges."
+  ],
+  "pictures": [
+    { "src": "pictures/board.jpg", "say": "Drag the plug to a face" },
+    { "src": "pictures/call.jpg", "say": "Joan answers. Each knot is a hand her words passed through" },
+    { "src": "pictures/birds.jpg", "say": "One word dropped on 30 lives" },
+    { "src": "pictures/years.jpg", "say": "Turn the year back and the lamps go out" },
+    { "src": "pictures/fake.jpg", "say": "A famous line that is not in his papers" }
+  ],
+  "use": [
+    "Drag the plug onto a face, or just tap one.",
+    "Tap a question, or type your own.",
+    "Tap a knot in the cord to see who carried the words to you. Tap the words to read around them.",
+    "Slide the year back. They only know what they had said by then."
+  ],
+  "built": [
+    "The page holds 5.2 million words by 30 people, cut into 89,357 passages. An answer is always one of those passages, word for word.",
+    "A question you type is searched on your own device: first by words, then by meaning, then a small reader model scores the best passages. Both models run in code written for this project, and nothing you type is sent anywhere.",
+    "245 answers were picked by hand. The build stops if any of them is not word for word in its source.",
+    "The faces are made of wires. Each wire is a string that swings when you pluck it and shakes when words come down the line.",
+    "The hard part was knowing when to say nothing. If the best passage is not about your question, the wires go flat and it says so."
+  ],
+  "stack": [
+    { "name": "TypeScript", "why": "the search engine, the page and the tests" },
+    { "name": "C and WebAssembly", "why": "runs the two small models inside the browser" },
+    { "name": "Python", "why": "turns old books, letters and trial records into dated passages" },
+    { "name": "mdbr-leaf-ir and TinyBERT cross-encoder", "why": "small open models that find and judge passages" },
+    { "name": "Project Gutenberg and Wikisource", "why": "where the words come from" }
+  ],
+  "research": [
+    { "text": "Historians look at who wrote a text before they read it. Students mostly do not. So here the source comes before the words.", "source": "Wineburg, Historical Problem Solving, 1991", "url": "https://marcuse.faculty.history.ucsb.edu/classes/2c/500/91WineburgReadingHistTexts.pdf" },
+    { "text": "An app that let people chat with invented versions of historical figures had them say false things. That is why nothing here is written for anyone.", "source": "Rolling Stone, 2023", "url": "https://www.rollingstone.com/culture/culture-news/historical-figures-ai-chat-bot-lies-dead-people-1234664257/" },
+    { "text": "In a museum trial, a plain \"I don't know\" annoyed visitors. So silence here always offers the closest thing on record, or the year they first spoke of it.", "source": "Engstrøm and Løvlie, 2025", "url": "https://arxiv.org/pdf/2503.22345v1" }
+  ],
+  "limits": [
+    "It can pick the wrong passage. On 267 test questions, the first one was on the subject 76% of the time.",
+    "It wrongly stays silent for about 14% of fair questions, and wrongly answers about 8% of impossible ones.",
+    "Silence means nothing was found in this collection. It does not prove they never said it.",
+    "Many of the words are old translations. The 30 people were chosen partly because their words are free to share, so this is not a fair sample of history.",
+    "The first question you type takes longer, because about 20 MB has to load."
+  ]
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Time Machine History</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#CDBDF2">
+<meta property="og:title" content="Time Machine History"><meta property="og:description" content="Plug into the past. 30 people. Only their real words."><meta property="og:image" content="https://amogh-code.github.io/time-machine-history/pictures/board.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/BricolageBig.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section id="exchange" aria-label="The exchange">
+  <h1>Plug into <span>the past.</span></h1>
+  <button id="mute" type="button" aria-pressed="false" aria-label="Sound" data-touch><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="wave" d="M16 9q2 3 0 6M18.500 6.500q4 5.500 0 11"/></svg></button>
+  <div id="board" role="group" aria-label="Thirty people. Pick one to ring."></div>
+  <div class="rail" id="years"><div class="bars"></div><div class="grip"><b></b></div><input type="range" min="0" max="1000" value="1000" aria-label="Year: lamps light for everyone who had spoken by then"></div>
+  <div id="call" hidden>
+    <div class="face"><canvas aria-hidden="true"></canvas><button class="prev" type="button" aria-label="Ring the person before" data-touch><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="next-up" type="button" aria-label="Ring the next person" data-touch><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    <div class="pane">
+      <header><h2 tabindex="-1"></h2><p class="who"></p><button class="hang" type="button" data-touch>Hang up<kbd>Esc</kbd></button></header>
+      <div class="line"><svg aria-hidden="true" preserveAspectRatio="none"><path class="rim"/><path class="cord"/></svg><div class="knots"></div><p class="hand" aria-live="polite"></p></div>
+      <p class="stamp"><b></b><a target="_blank" rel="noopener"></a></p>
+      <p class="asked"></p>
+      <div class="say" aria-live="polite"><p></p></div>
+      <div class="also"></div>
+      <div class="chips" role="group" aria-label="Questions to ask"></div>
+      <form class="ask"><input type="text" maxlength="160" autocomplete="off" enterkeyhint="send"><button type="submit" data-touch>Ask</button></form>
+      <div class="rail" id="life"><div class="bars"></div><div class="grip"><b></b></div><input type="range" aria-label="Year: only words from before then"></div>
+    </div>
+  </div>
+  <canvas id="rope" aria-hidden="true"></canvas>
+  <div id="plug" aria-hidden="true"></div>
+  <p id="hint" hidden>Drag me</p>
+</section>
+
+<section id="birds" aria-label="Words by age">
+  <h2>Drop a word on 30 lives.</h2>
+  <div class="words"><form><input type="text" list="all-words" placeholder="any word" aria-label="A word" autocomplete="off" autocapitalize="off"><datalist id="all-words"></datalist></form></div>
+  <div class="wires"><canvas tabindex="0" role="img" aria-label="Thirty wires, one for each life. Use the arrow keys to move between birds."></canvas><div class="perch" aria-live="polite" hidden></div></div>
+</section>
+
+<section id="fakes" aria-label="Real or fake">
+  <h2>Did they really say it?</h2>
+  <div class="lamps" aria-hidden="true"></div>
+  <div class="stage"><div class="face"><canvas aria-hidden="true"></canvas></div>
+    <div class="quote"><p class="name"></p><blockquote></blockquote><div class="judge"><button type="button" data-v="1" data-touch data-solid>Real</button><button type="button" data-v="0" data-touch data-solid>Fake</button></div><div class="verdict" aria-live="polite" hidden><p class="big"></p><p class="why"></p><p class="near"></p><p class="src"><a target="_blank" rel="noopener"></a></p><button type="button" class="next" data-touch>Next</button></div></div></div>
+</section>
+
+<now-you-know>
+  <p>Joan of Arc wrote none of her words here. Clerks took them down.</p>
+  <p>Samuel Pepys buried his cheese while London burned.</p>
+  <p>“Be the change you wish to see in the world” is nowhere in the 318,000 words of Gandhi’s here.</p>
+</now-you-know>
+<p class="onward"><a href="product.html" data-touch>Product</a><a href="about.html" data-touch>About</a><a href="made.html" data-touch>How it’s made</a></p>
+</main>
+<script src="app.js" type="module"></script>
+<script src="https://amogh-code.github.io/signature.js" defer></script>
+</body>
+</html>
